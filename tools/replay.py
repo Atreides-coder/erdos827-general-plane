@@ -30,6 +30,8 @@ if __name__ == "__main__":
     args.add_argument("--hits", action="store_true", help="also check the 2^20 supports with C++17")
     opt = args.parse_args()
     check("Erdos827TwoLayer")
+    check("Erdos827Tail45")
+    check("Erdos827ZeroHit")
     if opt.hits:
         with TemporaryDirectory() as work:
             exe = Path(work) / "seventy"
@@ -48,6 +50,7 @@ if __name__ == "__main__":
         check(n)
     if opt.algebra or opt.large:
         check("Erdos827HitControl")
+        check("Erdos827TailMask")
         for n in ["Erdos827Junction", "Erdos827SingularCenters", "Erdos827JointCross"]:
             check(n)
         check("Erdos827JointCycleSS", signs=True, unordered=True)
