@@ -1,0 +1,8 @@
+GP: 78 distances, 286 areas, 715 circle determinants OK
+Distinct radii: 113 new: 66
+Old bad: 792 new bad: 255 new good: 240
+First good: (0, 2, 4, 6, 12)
+k 3 sets 286 min 26 max 139 threshold 9
+k 4 sets 715 min 69 max 244 threshold 26
+k 5 sets 1287 min 139 max 290 threshold 43
+k 6 sets 1716 min 214 max 366 threshold 70

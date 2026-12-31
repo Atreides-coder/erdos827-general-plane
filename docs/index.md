@@ -9,6 +9,11 @@
 - [五锚 Lean 进度](../research/E827FiveAnchorLean/README.md)
 - [三秩证明的当前边界](rank-three.md)
 
+## 七锚和六个补点
+
+- [十一点两层替换与至多八行恢复](../research/Erdos827-十一点两层替换与八行恢复.md)
+- [七十项跨点命中、子集下界及全坏十二点的对照](../research/Erdos827-七锚六候选的七十条跨点命中.md)
+
 ## 三秩的联立与交替环
 
 - [Dot 的几何引理与核验证书](../research/dot/2026-12-31/README.md)

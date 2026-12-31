@@ -1,0 +1,8 @@
+Path counts: 23
+Single center: [0, 0, 2, 4, 8, 8, 9, 9, 7, 9, 9, 10]
+All centers: [0, 0, 2, 4, 8, 8, 10, 12, 16, 16, 18, 20]
+Safety deductions: [0, 0, 0, 3, 6, 9]
+Even profiles: 2184 minimum gap: 2
+Nested hits r = 3 costs: [60, 50, 36, 30, 22, 22, 18, 20, 22, 21, 20]
+Nested hits r = 4 costs: [48, 36, 32, 24, 28, 28, 30, 32, 34, 36]
+Nested hits r = 5 costs: [32, 30, 24, 26, 29, 33, 38, 43, 48]

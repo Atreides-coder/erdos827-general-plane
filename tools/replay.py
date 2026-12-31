@@ -2,6 +2,7 @@
 import argparse
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[1] / "research"
@@ -26,7 +27,18 @@ if __name__ == "__main__":
     args.add_argument("--algebra", action="store_true", help="also run python-flint checks")
     args.add_argument("--large", action="store_true", help="also recompute both signs of JointLast and JointCFClosure")
     args.add_argument("--low-final", action="store_true", help="also check the archived final tables with C++17")
+    args.add_argument("--hits", action="store_true", help="also check the 2^20 supports with C++17")
     opt = args.parse_args()
+    check("Erdos827TwoLayer")
+    if opt.hits:
+        with TemporaryDirectory() as work:
+            exe = Path(work) / "seventy"
+            subprocess.run(["c++", "-std=c++17", "-O2", "Erdos827Seventy.cpp", "-o", str(exe)],
+                           check=True, cwd=HERE)
+            out = subprocess.check_output([str(exe)], cwd=HERE).decode().splitlines()
+            if out != (HERE/"Erdos827Seventy.txt").read_text(encoding="utf-8").splitlines():
+                sys.exit("Erdos827Seventy differs from the stored transcript")
+            print("OK Erdos827Seventy", len(out), "lines", flush=True)
     for n in ["Erdos827TenPointCheck", "Erdos827JointBudget", "Erdos827JointDisk"]:
         for row in run(n):
             print(row)
@@ -35,6 +47,7 @@ if __name__ == "__main__":
               "Erdos827JointSSDegree", "Erdos827JointSSFour"]:
         check(n)
     if opt.algebra or opt.large:
+        check("Erdos827HitControl")
         for n in ["Erdos827Junction", "Erdos827SingularCenters", "Erdos827JointCross"]:
             check(n)
         check("Erdos827JointCycleSS", signs=True, unordered=True)
