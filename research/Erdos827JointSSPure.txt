@@ -1,0 +1,3 @@
+Line and radius checks 152 plus 8 negative-sum exclusions
+Pencil sign 1 degrees 6 6 gcd 1
+Pencil sign -1 degrees 6 6 gcd 1

@@ -27,11 +27,12 @@ if __name__ == "__main__":
     args.add_argument("--large", action="store_true", help="also recompute both signs of JointLast and JointCFClosure")
     args.add_argument("--low-final", action="store_true", help="also check the archived final tables with C++17")
     opt = args.parse_args()
-    for n in ["Erdos827TenPointCheck", "Erdos827JointBudget"]:
+    for n in ["Erdos827TenPointCheck", "Erdos827JointBudget", "Erdos827JointDisk"]:
         for row in run(n):
             print(row)
         print("OK",n,flush=True)
-    for n in ["Erdos827JointCycle", "Erdos827JointCycleCover", "Erdos827JointSSCover", "Erdos827JointCFCheck"]:
+    for n in ["Erdos827JointCycle", "Erdos827JointCycleCover", "Erdos827JointSSCover", "Erdos827JointCFCheck",
+              "Erdos827JointSSDegree", "Erdos827JointSSFour"]:
         check(n)
     if opt.algebra or opt.large:
         for n in ["Erdos827Junction", "Erdos827SingularCenters", "Erdos827JointCross"]:
@@ -39,6 +40,8 @@ if __name__ == "__main__":
         check("Erdos827JointCycleSS", signs=True, unordered=True)
         check("Erdos827JointCFGeometry", signs=True, unordered=True)
         check("Erdos827JointSSCore")
+        for n in ["Erdos827JointSSAngle", "Erdos827JointSSCubic", "Erdos827JointSSPure"]:
+            check(n)
     if opt.low_final:
         for row in run("Erdos827Star88", "--last"):
             print(row)

@@ -22,4 +22,14 @@
 
 **共享三个单点的四边环已排除。** [六锚限制](../research/Erdos827JointCFGeometry.md) 把二十枚三角形的十六个值固定为四对重复及十二个单值。由此将第五窗剩余的八种比较与各自用到的窗口联立。[共同半径的两个二次式](../research/Erdos827JointCFClosure.md) 排除了最后两类命中。该局部证明是计算辅助结果。[独立小核验](../research/Erdos827JointCFCheck.py) 检查标签与 32 个测试点，完整分解需另行运行。
 
-只共享两名单点时，[同一动点的五窗检验](../research/Erdos827JointSSCore.md)也迫使六锚恰有十六个半径。两条曲线各剩九扇必须用到各自第三单点的窗口。对这张精确半径表，[正则特化检验](../research/Erdos827JointCycleSS.md) 保留全部退化与无穷远问题。此项尚无完整特征零提升。也须处理更长的环、混合供给，以及此页两项附加限制以外的三秩情形。
+只共享两名单点时，[同一动点的五窗检验](../research/Erdos827JointSSCore.md)也迫使六锚恰有十六个半径。两条曲线各剩九扇必须用到各自第三单点的窗口。
+
+## 恰共两个单点的短环
+
+[Dot 的研究资料](../research/dot/2026-12-31/README.md)提供了圆盘、中垂弦及外心反射的比较。这里先将其用于[非极大半径的圆弧计数](../research/Erdos827JointDisk.md)和[共用两位标记者的方向约束](../research/Erdos827JointCone.md)。六锚本身可以同时实现全坏与两个被动半径恰为最大、次大。还须加入曲线上各自的第三单点。
+
+取六锚的归一实坐标域 $K$。由[非直角检验](../research/Erdos827JointSSAngle.md)、[次数上界](../research/Erdos827JointSSDegree.md)及[三次排除](../research/Erdos827JointSSCubic.md)，任一第三单点 $u$ 对 $K$ 的次数属于 $\{1,2,4\}$。三次排除覆盖该环的两种参数投影。它不需要把早期[正则特化](../research/Erdos827JointCycleSS.md)的所有边界当作已排除。
+
+四次时，[六条曲内边不能命中旧值](../research/Erdos827JointSSPure.md)。[九窗与共同外心](../research/Erdos827JointSSFour.md)迫使对应的扩张由两个独立平方根生成。只有三或四条跨边命中旧值，每个端点至多参与两条。各对相接命中边给出的四个共轭点必须一致，而且都落在同一条曲线上。
+
+**仍待解决。** 上述四个共轭点的相容性，以及一次和二次补点都未判定。更长的环、混合供给和本页两项附加限制以外的三秩情形也仍需处理。

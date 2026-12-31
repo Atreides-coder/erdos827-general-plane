@@ -11,16 +11,16 @@ python3 tools/check_files.py
 python3 tools/replay.py
 ~~~
 
-基础检查含十点旧构造、垂心面计数、交替环、八点窗口权重和六锚限制后的覆盖和 32 个有限域样本的独立几何复算。十点构造是早期对照。证明一般平面下界 13 使用双曲线十二点构造。
+基础检查含十点旧构造、垂心面计数、交替环、八点窗口权重和六锚限制后的覆盖和 32 个有限域样本的独立几何复算。另含两个中心的六锚有理数对照、次数上界和四次补点的标签递归。十点构造是早期对照。证明一般平面下界 13 使用双曲线十二点构造。
 
-含代数的检查采用 python-flint 0.9.0，含[两名单点的六锚限制](../research/Erdos827JointSSCore.md)所用的二十二项齐次次数检验。低重数末步另用 C++17 编译器。
+含代数的检查采用 python-flint 0.9.0，含[两名单点的六锚限制](../research/Erdos827JointSSCore.md)所用的二十二项齐次次数检验，以及非直角、三次排除与四次曲内命中的消元计算。低重数末步另用 C++17 编译器。
 
 ~~~sh
 python3 -m pip install python-flint==0.9.0
 python3 tools/replay.py --algebra --low-final
 ~~~
 
-[本次复跑记录](replay.txt) 涵盖上面带参数的一行。低重数末步从 172 张存档表开始，两种扩张搜索均应返回零。重建这些表和更早阶段需按[低重数证明](../research/Erdos827-平面四点固定后的维数归约.md#低重数分支的排除)逐节复跑。另可加 `--large`，额外核验 JointLast 与 JointCFClosure 的两种符号下的多项式分解。该项会占用较多内存。
+[代数复跑记录](replay-algebra.txt) 对应上面的 `--algebra`。[原复跑记录](replay.txt) 另含低重数末步。低重数末步从 172 张存档表开始，两种扩张搜索均应返回零。重建这些表和更早阶段需按[低重数证明](../research/Erdos827-平面四点固定后的维数归约.md#低重数分支的排除)逐节复跑。另可加 `--large`，额外核验 JointLast 与 JointCFClosure 的两种符号下的多项式分解。该项会占用较多内存。
 
 ## Lean 与五锚
 

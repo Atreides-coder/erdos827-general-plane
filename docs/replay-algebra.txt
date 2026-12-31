@@ -1,0 +1,22 @@
+120 noncollinear triples, 210 nonconcyclic quadruples, 252 five-point subsets with a certified repeated radius.
+OK Erdos827TenPointCheck
+orthocentric residual upper bounds by n: [-30, -24, -14, -12, -18, -20, -38, -48, -70, -96]
+five-person charge reserves by n: [54, 44, 34, 30, 30, 38, 42, 62, 86, 122]
+OK Erdos827JointBudget
+Six anchors in general position: 16 distinct radii, 6 bad five-sets, correct order.
+OK Erdos827JointDisk
+OK Erdos827JointCycle 5 lines
+OK Erdos827JointCycleCover 11 lines
+OK Erdos827JointSSCover 8 lines
+OK Erdos827JointCFCheck 3 lines
+OK Erdos827JointSSDegree 3 lines
+OK Erdos827JointSSFour 2 lines
+OK Erdos827Junction 9 lines
+OK Erdos827SingularCenters 4 lines
+OK Erdos827JointCross 6 lines
+OK Erdos827JointCycleSS 61 lines
+OK Erdos827JointCFGeometry 42 lines
+OK Erdos827JointSSCore 24 lines
+OK Erdos827JointSSAngle 4 lines
+OK Erdos827JointSSCubic 14 lines
+OK Erdos827JointSSPure 3 lines

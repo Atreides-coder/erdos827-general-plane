@@ -1,0 +1,4 @@
+F=0 1 (4, 785721, 3, 5)
+1 right-at-x gcd 2 infinity 0 extra -
+F=0 -1 (4, 214282, 2, 5)
+-1 right-at-x gcd 2 infinity 0 extra -

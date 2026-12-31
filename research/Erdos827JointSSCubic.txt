@@ -1,0 +1,14 @@
+sign 1 case 1 degrees [222, 220, 222] removed 166 remaining 56 projective gcd 0
+sign 1 case 2 degrees [384, 381, 384] removed 292 remaining 92 projective gcd 0
+sign 1 case 3 degrees [224, 223, 224] removed 152 remaining 72 projective gcd 0
+sign 1 case 4 degrees [224, 223, 224] removed 152 remaining 72 projective gcd 0
+sign 1 case 5 degrees [224, 224, 224] removed 146 remaining 78 projective gcd 0
+sign -1 case 1 degrees [222, 220, 222] removed 162 remaining 60 projective gcd 0
+sign -1 case 2 degrees [384, 381, 384] removed 288 remaining 96 projective gcd 0
+sign -1 case 3 degrees [224, 223, 224] removed 144 remaining 80 projective gcd 0
+sign -1 case 4 degrees [224, 223, 224] removed 144 remaining 80 projective gcd 0
+sign -1 case 5 degrees [224, 224, 224] removed 128 remaining 96 projective gcd 0
+gcd over Z 64 [('a', 2), ('a - b', 4), ('b', 2), ('c', 6)]
+gcd over Z 1 [('a', 3), ('b^2*c^2 + 1', 3)]
+gcd over Z 512 [('a', 2), ('a + c', 1), ('a - b', 1), ('a - c', 2), ('b', 5), ('b + c', 1), ('b - c', 1), ('c', 7)]
+gcd over Z 4096 [('a', 5), ('a + c', 2), ('a - b', 1), ('a - c', 5), ('a^2*b^2 + 1', 4), ('b', 5), ('b + c', 5), ('b - c', 2), ('c', 10)]

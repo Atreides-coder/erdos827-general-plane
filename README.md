@@ -16,6 +16,7 @@ Given 13 points in the Euclidean plane, with no three collinear and no four conc
 
 ## 阅读和重跑
 
+- [Dot 的研究资料](research/dot/2026-12-31/README.md) 收录极大半径、外心反射和仅交一点的比较等条件性结果。
 - [复核指南](docs/verification.md) 说明如何区分已验证的结论、局部证书和探索性计算。
 - [研究索引](docs/index.md) 按主题列出手稿。源文件在 [research](research) 下保留相对路径和同名输出。旧文中的进度和待审状态对应撰写时的记录。
 - [文件清单](SHA256SUMS) 记录公开版的 SHA-256。可用 Python 3.10 以上版本从仓库根目录运行下面两行。

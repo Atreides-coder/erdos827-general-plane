@@ -1,0 +1,3 @@
+No old hit: paths 0
+Old-hit labels, feasible groups in the relaxation: [('Le', 3), ('Lf', 3), ('xe', 3), ('xf', 3)]
+All surviving paths force the complementary new edge to hit the opposite active pair.

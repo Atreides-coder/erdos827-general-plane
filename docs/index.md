@@ -11,6 +11,14 @@
 
 ## 三秩的联立与交替环
 
+- [Dot 的几何引理与核验证书](../research/dot/2026-12-31/README.md)
+- [共用两名标记者的两枚翼不能同时跨过同一半径](../research/Erdos827JointCone.md)
+- [同一顶点的等半径三角形，圆弧相交与更大半径的代价](../research/Erdos827JointDisk.md)
+- [两个相遇中心都不能看到反足对的直径](../research/Erdos827JointSSAngle.md)
+- [两名单点相遇时，第三单点对六锚至多四次](../research/Erdos827JointSSDegree.md)
+- [恰共两个单点的四边环，排除三次补点](../research/Erdos827JointSSCubic.md)
+- [四次补点不能在本曲线上命中旧半径](../research/Erdos827JointSSPure.md)
+- [四次补点必由两个独立平方根生成](../research/Erdos827JointSSFour.md)
 - [分散三秩的两种供给结构都还需要曲线外的混合比较](../research/Erdos827JointBudget.md)
 - [三秩的四边环不能共用三个单点](../research/Erdos827JointCFClosure.md)
 - [三名单点相同的四边环，六个旧点只能有十六种半径](../research/Erdos827JointCFGeometry.md)
