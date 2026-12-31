@@ -1,0 +1,8 @@
+5-set counts: [('cceeu', 2), ('cceuv', 4), ('ccevx', 8), ('ceuvx', 8), ('ceuxx', 8), ('cuvxx', 4)]
+4-set counts and costs: [(('cceu', 4), 4), (('ccev', 8), 4), (('ccuv', 2), 2), (('ceuv', 8), 4), (('ceux', 8), 16), (('cuvx', 8), 8), (('cvxx', 8), 4), (('uvxx', 8), 1)]
+total marked faces 13 minimum uncovered among 34 in relaxation 10
+total marked faces 14 minimum uncovered among 34 in relaxation 7
+total marked faces 15 minimum uncovered among 34 in relaxation 4
+total marked faces 16 minimum uncovered among 34 in relaxation 3
+total marked faces 17 minimum uncovered among 34 in relaxation 1
+total marked faces 18 minimum uncovered among 34 in relaxation 0

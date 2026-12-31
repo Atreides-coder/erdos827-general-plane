@@ -281,6 +281,7 @@
 - [在三秩反例的全部窗口上同时限制重复记录](../research/Erdos827GlobalCost.md)
 - [三秩五锚的两张好面及孤立交点](../research/Erdos827Iso.md)
 - [两处被动匹配且共享三个单点时，第三个窗口只余八种比较](../research/Erdos827JointLast.md)
+- [仅共两名单点时，六锚也恰有十六个半径](../research/Erdos827JointSSCore.md)
 - [八名外人不可能全在旧半径圆上](../research/Erdos827Mirrors.md)
 - [三秩时，沿双标记五人窗相邻的二秩面所受的限制](../research/Erdos827MixAnchor.md)
 - [五锚补点的同时约化与相容图](../research/Erdos827OrbitGraph.md)

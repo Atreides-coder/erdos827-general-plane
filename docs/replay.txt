@@ -5,31 +5,14 @@ five-person charge reserves by n: [54, 44, 34, 30, 30, 38, 42, 62, 86, 122]
 OK Erdos827JointBudget
 OK Erdos827JointCycle 5 lines
 OK Erdos827JointCycleCover 11 lines
+OK Erdos827JointSSCover 8 lines
 OK Erdos827JointCFCheck 3 lines
 OK Erdos827Junction 9 lines
 OK Erdos827SingularCenters 4 lines
 OK Erdos827JointCross 6 lines
 OK Erdos827JointCycleSS 61 lines
 OK Erdos827JointCFGeometry 42 lines
-172 2390435 0
-10 prefixes, 119357 nodes, 0 leaves
-20 prefixes, 248897 nodes, 0 leaves
-30 prefixes, 378459 nodes, 0 leaves
-40 prefixes, 537863 nodes, 0 leaves
-50 prefixes, 667550 nodes, 0 leaves
-60 prefixes, 853423 nodes, 0 leaves
-70 prefixes, 1008148 nodes, 0 leaves
-80 prefixes, 1144494 nodes, 0 leaves
-90 prefixes, 1296135 nodes, 0 leaves
-100 prefixes, 1537356 nodes, 0 leaves
-110 prefixes, 1705292 nodes, 0 leaves
-120 prefixes, 1850411 nodes, 0 leaves
-130 prefixes, 2038982 nodes, 0 leaves
-140 prefixes, 2182900 nodes, 0 leaves
-150 prefixes, 2276343 nodes, 0 leaves
-160 prefixes, 2380467 nodes, 0 leaves
-170 prefixes, 2501269 nodes, 0 leaves
-172 prefixes, 2518211 nodes, 0 leaves
+OK Erdos827JointSSCore 24 lines
 Erdos827Star88 fourth 164 input rows
 Ten point inputs Counter({3: 164, 4: 8})
 Erdos827Star88 outside 172 input rows

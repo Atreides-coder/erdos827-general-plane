@@ -1,0 +1,24 @@
+1 axes gcd 2 infinity 0 extra -
+1 CC gcd 3 infinity 0 extra (748915, 157660)
+1 XL gcd 2 infinity 0 extra -
+1 XLH gcd 2 infinity 0 extra -
+1 AA gcd 2 infinity 0 extra -
+1 AB gcd 2 infinity 0 extra -
+1 MF gcd 2 infinity 0 extra -
+1 MX1 gcd 2 infinity 0 extra -
+1 MX2 gcd 2 infinity 0 extra -
+1 right gcd 2 infinity 0 extra -
+-1 axes gcd 2 infinity 0 extra -
+-1 CC gcd 3 infinity 0 extra (769698, 390202)
+-1 XL gcd 2 infinity 0 extra -
+-1 XLH gcd 2 infinity 0 extra -
+-1 AA gcd 2 infinity 0 extra -
+-1 AB gcd 2 infinity 0 extra -
+-1 MF gcd 2 infinity 0 extra -
+-1 MX1 gcd 2 infinity 0 extra -
+-1 MX2 gcd 2 infinity 0 extra -
+-1 right gcd 2 infinity 0 extra -
+parallel point 77683 358461 277623 907644
+1 parallel gcd 2 infinity 0 extra -
+parallel point 190863 358461 277623 907644
+-1 parallel gcd 2 infinity 0 extra -

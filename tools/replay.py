@@ -31,13 +31,14 @@ if __name__ == "__main__":
         for row in run(n):
             print(row)
         print("OK",n,flush=True)
-    for n in ["Erdos827JointCycle", "Erdos827JointCycleCover", "Erdos827JointCFCheck"]:
+    for n in ["Erdos827JointCycle", "Erdos827JointCycleCover", "Erdos827JointSSCover", "Erdos827JointCFCheck"]:
         check(n)
     if opt.algebra or opt.large:
         for n in ["Erdos827Junction", "Erdos827SingularCenters", "Erdos827JointCross"]:
             check(n)
         check("Erdos827JointCycleSS", signs=True, unordered=True)
         check("Erdos827JointCFGeometry", signs=True, unordered=True)
+        check("Erdos827JointSSCore")
     if opt.low_final:
         for row in run("Erdos827Star88", "--last"):
             print(row)
