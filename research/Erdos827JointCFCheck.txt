@@ -1,0 +1,3 @@
+six anchors 190 pairs; W_M [6, 1, 4, 4, 8, 8, 4, 2, 8] CF cases 8 each corner reduces to eight comparisons
+Geometry 28 recorded specializations reproduced
+Closure 4 recorded specializations reproduced

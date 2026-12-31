@@ -20,4 +20,6 @@
 
 最短的交替环中，同两条五人曲线向两个不同分量供翼。[中心约束](../research/Erdos827JointCycle.md) 排除了共用同一个反足端点作中心的情形。若还共享第三个单点，先看[三处匹配](../research/Erdos827Junction.md)、[奇异线性系统](../research/Erdos827SingularCenters.md)、[两张旧表](../research/Erdos827JointCross.md) 和 [45 种比较的穷尽划分](../research/Erdos827JointLast.md)。
 
+**共享三个单点的四边环已排除。** [六锚限制](../research/Erdos827JointCFGeometry.md) 把二十枚三角形的十六个值固定为四对重复及十二个单值。由此将第五窗剩余的八种比较与各自用到的窗口联立。[共同半径的两个二次式](../research/Erdos827JointCFClosure.md) 排除了最后两类命中。该局部证明是计算辅助结果。[独立小核验](../research/Erdos827JointCFCheck.py) 检查标签与 32 个测试点，完整分解需另行运行。
+
 只共享两名单点时，[正则特化检验](../research/Erdos827JointCycleSS.md) 保留全部退化与无穷远问题。此项尚无完整特征零提升。也须处理更长的环、混合供给，以及此页两项附加限制以外的三秩情形。

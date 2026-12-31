@@ -12,6 +12,8 @@
 ## 三秩的联立与交替环
 
 - [分散三秩的两种供给结构都还需要曲线外的混合比较](../research/Erdos827JointBudget.md)
+- [三秩的四边环不能共用三个单点](../research/Erdos827JointCFClosure.md)
+- [三名单点相同的四边环，六个旧点只能有十六种半径](../research/Erdos827JointCFGeometry.md)
 - [两处被动半径相等时，不能用两张旧表之间的一条等式覆盖四个窗口](../research/Erdos827JointCross.md)
 - [五人曲线交替环，最短环的中心与剩余窗口](../research/Erdos827JointCycle.md)
 - [两枚正翼的八点窗口覆盖](../research/Erdos827JointCycleCover.md)

@@ -12,7 +12,7 @@ Given 13 points in the Euclidean plane, with no three collinear and no four conc
 | 共边碰撞 | [方向、六点禁构型](research/E827Direction.lean) 和 [垂心系统](research/E827Orthocentric.lean) | 局部 Lean 定理。[方向定理的公理记录](research/E827DirectionAxioms.txt) |
 | 固定五锚 | [计算辅助论证](research/Erdos827-固定五锚排除十三点.md) 及 [形式化进度](research/E827FiveAnchorLean/README.md) | 499 对候选的整表相容性尚未完全接入 Lean |
 | 低重数 | [每个半径至多出现三次的分支](research/Erdos827-平面四点固定后的维数归约.md#低重数分支的排除) | 纸笔及计算辅助证明。末步检查不覆盖全部上游推导 |
-| 高重数 | [全局分支表](research/Erdos827-平面四点固定后的维数归约.md#一般平面十三点的全局分支表)、[四秩复核范围](research/Erdos827-四秩旧链复查记录.md)、[三秩联立](docs/rank-three.md) | 尚未排除全部反例。有限候选、有限域样本和部分投影都不能单独证明不存在 |
+| 高重数 | [全局分支表](research/Erdos827-平面四点固定后的维数归约.md#一般平面十三点的全局分支表)、[四秩复核范围](research/Erdos827-四秩旧链复查记录.md)、[三秩联立](docs/rank-three.md)、[共享三个单点的四边环排除](research/Erdos827JointCFClosure.md) | 尚未排除全部反例。有限候选、有限域样本和部分投影都不能单独证明不存在 |
 
 ## 阅读和重跑
 

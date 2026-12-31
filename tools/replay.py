@@ -24,23 +24,25 @@ def check(name, signs=False, unordered=False):
 if __name__ == "__main__":
     args = argparse.ArgumentParser()
     args.add_argument("--algebra", action="store_true", help="also run python-flint checks")
-    args.add_argument("--large", action="store_true", help="also recompute the two signed JointLast runs")
+    args.add_argument("--large", action="store_true", help="also recompute both signs of JointLast and JointCFClosure")
     args.add_argument("--low-final", action="store_true", help="also check the archived final tables with C++17")
     opt = args.parse_args()
     for n in ["Erdos827TenPointCheck", "Erdos827JointBudget"]:
         for row in run(n):
             print(row)
         print("OK",n,flush=True)
-    for n in ["Erdos827JointCycle", "Erdos827JointCycleCover"]:
+    for n in ["Erdos827JointCycle", "Erdos827JointCycleCover", "Erdos827JointCFCheck"]:
         check(n)
     if opt.algebra or opt.large:
         for n in ["Erdos827Junction", "Erdos827SingularCenters", "Erdos827JointCross"]:
             check(n)
         check("Erdos827JointCycleSS", signs=True, unordered=True)
+        check("Erdos827JointCFGeometry", signs=True, unordered=True)
     if opt.low_final:
         for row in run("Erdos827Star88", "--last"):
             print(row)
         print("OK Erdos827Star88 --last (final stage only)",flush=True)
     if opt.large:
         check("Erdos827JointLast", signs=True, unordered=True)
+        check("Erdos827JointCFClosure", signs=True, unordered=True)
 
