@@ -1,0 +1,4 @@
+marks 0 projection degree 267 residual points 98
+edges 13 max degree 1 triangles 0
+marks 1 projection degree 612 residual points 327
+edges 1 max degree 1 triangles 0

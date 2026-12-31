@@ -1,0 +1,27 @@
+different 0 cost 4 lower 60 nodes 41
+different 0 cost 3 lower 49 nodes 193
+different 0 cost 2 lower 34 nodes 28547
+different 1 cost 4 lower 60 nodes 17
+different 1 cost 3 lower 47 nodes 285
+different 1 cost 2 lower 34 nodes 44423
+Link prefixes 987977, large 538108, extension nodes 6830911
+11 185913
+12 159217
+13 108092
+14 56392
+15 21699
+16 5776
+17 947
+18 72
+Excluded by packing 6866985
+Retained labelled cases 21672562
+Fano b 8553958786 minimum 810018113076960 margin 98365216498560 witness 19475 11395 7305 4609 2562 1540 1191
+Excluded by packing 3785660
+Retained labelled cases 26728233
+Fano b 8553958786 minimum 810018113076960 margin 98365216498560 witness 16417 8501 4661 4284 2364 1296 1184
+Excluded by packing 6866985
+Retained labelled cases 21672562
+b 12489138264 minimum 953615841381600 margin 145974358143360 witness 31605 31605 20255 11742 11742 7673 7902
+Excluded by packing 6866985
+Retained labelled cases 21672562
+b 11148002803 minimum 948484738256640 margin 674740048325760 witness 24064 15872 7680 7680 3008 1984 1215

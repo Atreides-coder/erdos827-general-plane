@@ -1,0 +1,19 @@
+unused triples 012 013 pair counts [ 9, 19 ] variables 1393 clauses 42518
+s UNSATISFIABLE
+s VERIFIED
+unused triples 012 234 pair counts [ 10, 18 ] variables 1386 clauses 42448
+s UNSATISFIABLE
+s VERIFIED
+86a2f9730a1fd68f76a081b8aa93a637c3aad0b6ece26761f9eba7a283de061b  mixed1.cnf
+baa832833a66c9113e82d1fce2b1cf5a520f8ac63c4312501ca0b9cb52b1d93e  mixed9.cnf
+a01481e8f9e9a726f0fa078025c9886f68bfcdc707223fae0e06bcda996e1319  mixed1.drat
+c74497dd99e808c20ffcab3a81c586c69f095bee3218cffc79c4b3728bac25f6  mixed9.drat
+c 257399 of 481950 lemmas in core using 8243577 resolution steps
+s VERIFIED
+c 294033 of 599677 lemmas in core using 9935583 resolution steps
+s VERIFIED
+7e596467a128bb249335e37d4c67c16dbbac06b008d0b9b4bce7401a87180802  onlyA.cnf
+d3280fbac9295aa005efb275cdd2f9208f114b4c69d2c65473e882e01099a4ad  onlyA.drat
+c 297117 of 591405 lemmas in core using 9882114 resolution steps
+c 0 RAT lemmas in core; 243154 redundant literals in core lemmas
+s VERIFIED

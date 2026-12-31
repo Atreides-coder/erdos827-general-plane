@@ -1,0 +1,3 @@
+perpendicular pairs 3 covers 85 survivors 0
+perpendicular pairs 2 covers 85 survivors 0
+perpendicular pairs 1 covers 85 survivors 0

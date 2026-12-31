@@ -1,0 +1,14 @@
+support intersections of sizes 0..4 [ 27449, 4608, 615, 80, 15 ]
+marked support, compared states, survivors 0 48 0
+marked support, compared states, survivors 15 57 0
+seven vertex graphs checked 13
+t, exceptional upper, excluded triples upper 2 0 48
+t, exceptional upper, excluded triples upper 3 0 38
+t, exceptional upper, excluded triples upper 4 6 38
+t, exceptional upper, excluded triples upper 5 18 47
+t, exceptional upper, excluded triples upper 6 28 56
+t, exceptional upper, excluded triples upper 7 28 56
+t, exceptional upper, excluded triples upper 8 28 56
+ambient size, direct positions guaranteed 9 3
+ambient size, direct positions guaranteed 13 6
+eleven-point window histogram [ 1, 30, 150, 200, 75, 6 ] full count 1287

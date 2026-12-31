@@ -1,0 +1,1 @@
+1048576 rooted star tables, 117170 positive units cases, 1026812856384 minimum positive-case surplus

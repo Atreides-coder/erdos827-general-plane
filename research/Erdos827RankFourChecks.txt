@@ -1,0 +1,100 @@
+[Erdos827OneMarkNine]
+0 supports=182 packs=1401 remain=0 pairs=383 tests=1336 possible=64
+1 supports=181 packs=819 remain=0 pairs=283 tests=909 possible=61
+2 supports=184 packs=1904 remain=0 pairs=440 tests=1588 possible=92
+3 supports=184 packs=1763 remain=0 pairs=445 tests=1638 possible=82
+4 supports=176 packs=839 remain=0 pairs=291 tests=1039 possible=63
+5 supports=181 packs=530 remain=0 pairs=224 tests=729 possible=41
+6 supports=195 packs=2844 remain=0 pairs=874 tests=3342 possible=256
+7 supports=198 packs=2518 remain=0 pairs=808 tests=3162 possible=213
+8 supports=197 packs=2676 remain=0 pairs=828 tests=3173 possible=225
+9 supports=203 packs=7296 remain=0 pairs=1265 tests=4805 possible=365
+10 supports=188 packs=1621 remain=0 pairs=651 tests=2311 possible=181
+11 supports=191 packs=1316 remain=0 pairs=565 tests=1959 possible=136
+12 supports=186 packs=1010 remain=0 pairs=461 tests=1540 possible=115
+13 supports=194 packs=3872 remain=0 pairs=861 tests=2933 possible=257
+total 30409 remain 0, visited 11396505, budget stops retained 78
+[Erdos827SparseAG]
+holes, double, nodes, survivors [ 10, 17 ] [] 168922 0
+holes, double, nodes, survivors [ 10, 17 ] [ 3, 24 ] 55345 0
+holes, double, nodes, survivors [ 10, 17 ] [ 12, 18 ] 39183 0
+holes, double, nodes, survivors [ 10, 12, 17 ] [] 16281 1
+holes, double, nodes, survivors [ 10, 12, 18 ] [] 15752 1
+holes, double, nodes, survivors [ 10, 12, 24 ] [] 15607 4
+holes, double, nodes, survivors [ 10, 18, 24 ] [] 13905 2
+template 1 0 15 7 11 10 9 6 14 1 2 12 4 8
+template 2 0 14 6 10 9 11 5 13 3 1 2 4 8
+template 3 inconsistent
+template 4 inconsistent
+template 5 0 6 10 14 13 15 9 5 3 1 2 4 8
+template 6 inconsistent
+template 7 0 11 12 3 9 13 6 1 10 14 2 4 8
+template 8 inconsistent
+[Erdos827AffineSeven]
+11 52 12 4654
+13 50 10 77
+14 49 9 124
+19 44 20 119
+21 42 18 7033
+22 41 17 6028
+25 38 33 4877
+26 37 34 841
+28 35 36 265
+degree 0 20537
+degree 1 15888
+degree 2 3494
+degree 3 363
+degree 4 12
+degree 5 1
+degree 6 0
+degree 7 0
+degree 8 0
+degree 9 0
+[Erdos827DoubleSeven]
+total 45808312 95776765 14277 reps 4080
+max 0 298
+max 1 1343
+max 2 1533
+max 3 1052
+max 4 152
+max 5 0
+max 6 0
+[Erdos827DoubleNine]
+end 13809 0 tested 1269776545 proj 839644 count0 400486 hits 0 one-sided 49225
+[Erdos827DoubleFour]
+total 844863564 1656731705 188836
+[SHA-256]
+3eeb018d293cd58d31594211355b9bbc1420137e09d9767d610407227d460e87  Erdos827DoubleSeven.txt
+ff6ac5285fa288bc07977e96eea3f851eb19c78683deb457ae21d089aea4d2f2  Erdos827DoubleFour.txt
+[Erdos827DoubleTen, degree count]
+0+3 188620 -> 0
+0+4 574890 -> 0
+0+5 519560 -> 0
+0+6 124710 -> 0
+1+1 55287 -> 0
+1+2 589397 -> 0
+1+3 1456206 -> 0
+1+4 1200032 -> 0
+1+5 210705 -> 0
+h=0 200116 76591
+h=1 571891 626307
+h=2 511063 1437672
+h=3 124710 1160352
+h=4 0 210705
+total 3283730 0 of 4919407 4312
+[Erdos827DoubleTen, DIRECT_SUBSETS]
+0+3 188620 -> 0
+0+4 574890 -> 0
+0+5 519560 -> 0
+0+6 124710 -> 0
+1+1 55287 -> 0
+1+2 589397 -> 0
+1+3 1456206 -> 0
+1+4 1200032 -> 0
+1+5 210705 -> 0
+h=0 200116 76591
+h=1 571891 626307
+h=2 511063 1437672
+h=3 124710 1160352
+h=4 0 210705
+total 3283730 0 of 4919407 4312

@@ -1,0 +1,15 @@
+VERIFIED pure8.cnf  6834 input clauses  1403 RUP steps
+VERIFIED pure9.cnf  14514 input clauses  2624 RUP steps
+VERIFIED pure10.cnf  27966 input clauses  3953 RUP steps
+VERIFIED pure11.cnf  49978 input clauses  2947 RUP steps
+VERIFIED pure12.cnf  84118 input clauses  8004 RUP steps
+VERIFIED pure13.cnf  134830 input clauses  9475 RUP steps
+VERIFIED mixed5.cnf  316 input clauses  31 RUP steps
+VERIFIED mixed6.cnf  1239 input clauses  152 RUP steps
+VERIFIED mixed7.cnf  3695 input clauses  784 RUP steps
+VERIFIED mixed8.cnf  8874 input clauses  1534 RUP steps
+VERIFIED mixed9.cnf  18693 input clauses  3126 RUP steps
+VERIFIED mixed10.cnf  35766 input clauses  10300 RUP steps
+VERIFIED mixed11.cnf  63544 input clauses  55115 RUP steps
+VERIFIED mixed12.cnf  106431 input clauses  231341 RUP steps
+VERIFIED mixed13.cnf  169900 input clauses  1425813 RUP steps

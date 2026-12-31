@@ -1,0 +1,6 @@
+opposite signs, -3.63 < derivative < -3.62
+GP: 35 area tests, 35 circle tests. Distinct radius classes: 26
+bad pentads by mark count {0: 5, 1: 3, 2: 12, 3: 1}
+23.75 using old indices (0, 3, 1, 2, 4, 5) OK
+27.108 using old indices (6, 1, 2, 0, 5, 4) OK
+four-sets by verified differential rank {3: 35}

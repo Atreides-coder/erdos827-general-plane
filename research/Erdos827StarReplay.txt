@@ -1,0 +1,62 @@
+python-flint 0.9.0
+discrete 20063 two banned pivots 25 observer 92 exception {(11, 181)} low-T tests 6772
+frame 11 total 304 directional 304 extra []
+frame 4 total 1881 directional 1881 extra []
+frame 5 total 956 directional 954 extra [93, 95]
+iso 5 0 Counter({'sample': 2})
+frame 3 total 1077 directional 1077 extra []
+frame 1 total 2117 directional 2117 extra []
+frame 0 total 437 directional 435 extra [93, 95]
+iso 0 0 Counter({'sample': 2})
+iso 0 2 Counter({'sample': 437})
+char0 11 cuts 8
+checked 11 1235 1495 unproved 0 []
+11 1 1 Counter({'lin': 1}) left6 0 [] left5 0 []
+line (4, 2, 4, 4, 0) 2 (1, 0, 1, 1, 0) 38 (3, 2, 3, 3, 0)
+frame 11 labels (3, 4, 5) catalog 862 observer 5 first 850 second 8 shifts 0 direct 1 embeddings 1273 six-anchor 172 [('3', 138), ('6', 33), ('J1', 1)]
+char0 0 cuts 4
+checked 0 1644 3347 unproved 0 []
+0 39 118 Counter({'link': 113, 'lin': 13, 'cc': 4}) left6 1 [(865, ('x4',), ('x4',))] left5 0 []
+CC013 2 24408 (22, 22, 16, 16, 0)
+frame 0 labels (0, 1, 2) catalog 1222 observer 5 first 1176 second 41 shifts 1 direct 3 embeddings 1858 six-anchor 243 [('0', 230), ('3', 7), ('J1', 6)]
+char0 7 cuts 5
+checked 7 1577 3042 unproved 0 []
+7 7 19 Counter({'cc': 4}) left6 0 [] left5 3 [(185, [{'2'}, {'2'}]), (374, [{'m124', '2'}, {'2'}]), (375, [{'2'}, {'2'}])]
+frame 7 labels (3, 0, 4) catalog 1881 observer 9 first 1858 second 18 shifts 2 direct 0 embeddings 2840 six-anchor 372 [('0', 372)]
+char0 3 cuts 2
+checked 3 1571 3014 unproved 0 []
+3 21 45 Counter({'lin': 12, 'cc': 8}) left6 0 [] left5 8 [(197, [{'0'}, {'0'}]), (210, [{'0'}, {'0'}]), (279, [{'0'}, {'0'}]), (290, [{'0'}, {'0'}]), (1540, [{'0'}, {'0'}]), (1783, [{'0'}, {'0'}])]
+frame 3 labels (0, 1, 5) catalog 2113 observer 9 first 2077 second 26 shifts 1 direct 0 embeddings 3171 six-anchor 380 [('0', 380)]
+char0 9 cuts 5
+checked 9 1589 3107 unproved 0 []
+9 5 9 Counter({'cc': 4}) left6 0 [] left5 0 []
+frame 9 labels (3, 1, 4) catalog 1881 observer 9 first 1859 second 19 shifts 1 direct 0 embeddings 2828 six-anchor 372 [('0', 372)]
+char0 10 cuts 5
+checked 10 1572 2982 unproved 0 []
+10 8 16 Counter({'cc': 4, 'lin': 1}) left6 0 [] left5 4 [(210, [{'0'}, {'0'}]), (225, [{'0'}, {'0'}]), (287, [{'0'}, {'0'}]), (300, [{'0'}, {'0'}])]
+frame 10 labels (3, 1, 5) catalog 1866 observer 9 first 1842 second 18 shifts 2 direct 0 embeddings 2839 six-anchor 387 [('0', 385), ('1', 2)]
+char0 8 cuts 4
+checked 8 1852 3525 unproved 0 []
+8 5 9 Counter({'cc': 8, 'lin': 1}) left6 0 [] left5 0 []
+frame 8 labels (3, 1, 2) catalog 1076 observer 5 first 1064 second 11 shifts 0 direct 0 embeddings 1647 six-anchor 216 [('0', 216)]
+char0 2 cuts 2
+checked 2 1495 3052 unproved 0 []
+2 13 21 Counter({'cc': 12, 'lin': 9}) left6 0 [] left5 0 []
+frame 2 labels (0, 1, 4) catalog 2117 observer 9 first 2090 second 26 shifts 0 direct 0 embeddings 3194 six-anchor 411 [('0', 411)]
+char0 5 cuts 0
+checked 5 1202 1458 unproved 0 []
+5 0 0 Counter() left6 0 [] left5 0 []
+frame 5 labels (0, 4, 5) catalog 956 observer 5 first 947 second 8 shifts 0 direct 0 embeddings 1416 six-anchor 202 [('0', 201), ('1', 1)]
+char0 1 cuts 2
+checked 1 1551 2897 unproved 0 []
+1 9 13 Counter({'lin': 9, 'cc': 4}) left6 0 [] left5 0 []
+frame 1 labels (0, 1, 3) catalog 2117 observer 9 first 2094 second 23 shifts 0 direct 0 embeddings 3200 six-anchor 398 [('0', 398)]
+char0 4 cuts 0
+checked 4 1384 2290 unproved 0 []
+4 0 0 Counter() left6 0 [] left5 0 []
+frame 4 labels (0, 3, 4) catalog 1881 observer 9 first 1865 second 16 shifts 0 direct 0 embeddings 2777 six-anchor 363 [('0', 363)]
+char0 6 cuts 4
+checked 6 2095 5262 unproved 0 []
+6 8 16 Counter({'cc': 16}) left6 0 [] left5 0 []
+frame 6 labels (3, 0, 1) catalog 2117 observer 9 first 2091 second 25 shifts 0 direct 0 embeddings 3217 six-anchor 411 [('0', 411)]
+STAR COMPLETE

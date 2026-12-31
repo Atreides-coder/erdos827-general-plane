@@ -1,0 +1,19 @@
+n 8 relaxed plans 149 min surplus by path sizes, units 1/12 { '22': 0, '23': 15, '24': 21, '33': 18, '34': 12, '222': 6, '223': 9 }
+slots 24 upper 54
+n 9 relaxed plans 978 min surplus by path sizes, units 1/18 {
+  '22': 6,
+  '23': 39,
+  '24': 55,
+  '33': 54,
+  '34': 52,
+  '44': 32,
+  '222': 0,
+  '223': 15,
+  '224': 31,
+  '233': 12,
+  '2222': 16
+}
+slots 36 upper 102
+mixed demand by anchor count 8 [ 56, 56, 56, 56, 52, 40 ]
+mixed demand by anchor count 9 [ 126, 126, 126, 126, 121, 105 ]
+full rank lower bound 15 mixed 14 anchor choices preserving 15 rows >= 672

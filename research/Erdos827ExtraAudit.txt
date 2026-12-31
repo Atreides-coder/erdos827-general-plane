@@ -1,0 +1,13 @@
+all nonrepeating labels: [((12, 18), 12), ((3, 12), 4), ((3, 13), 12), ((0, 20), 12), ((0, 18), 12), ((0, 14), 6), ((0, 7), 6), ((0, 22), 12), ((0, 12), 12), ((15, 22), 6), ((3, 17), 12), ((4, 17), 12), ((3, 23), 6)]
+type 6 (0, 7) irreducible at seed, degree (0, 2)
+type 7 (0, 22) irreducible at seed, degree (0, 2)
+type 8 (0, 12) irreducible at seed, degree (1, 2)
+type 9 (15, 22) irreducible at seed, degree (0, 2)
+type 10 (3, 17) irreducible at seed, degree (4, 2)
+type 11 (4, 17) irreducible at seed, degree (0, 2)
+type 12 (3, 23) irreducible at seed, degree (0, 2)
+opposite-window labels [('common', 53), ('two', 78), ('use', 1507)]
+residual degrees [(0, 56), (1, 201), (2, 541), (3, 330), (4, 295), (5, 6), (6, 78)]
+exceptional tests [('forbidden', 9)]
+six-anchor capacities [(0, 3905), (1, 6), (2, 4), (3, 27)] checked
+all irreducible base orbits and labels covered

@@ -1,0 +1,4 @@
+j=1 counted=826848 largest=8 max=0 at 9AB 9AC 019 239 45A 67A
+j=2 counted=665760 largest=7 max=-4 at 9AB 9AC 019 023 245 246 278
+j=3 counted=11340 largest=6 max=-12 at 9AB 9AC 012 013 456 457
+total=1503948

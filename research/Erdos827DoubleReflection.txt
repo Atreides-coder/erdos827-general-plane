@@ -1,0 +1,4 @@
+modulus 1000033 unit factors available 63
+window 01457 comparisons 45 unit divisions 223 degree 840 max one 46 gcd degree 840
+window 12458 comparisons 45 unit divisions 195 degree 1065 max one 54 gcd degree 7
+window 02357 comparisons 45 unit divisions 223 degree 840 max one 46 gcd degree 0

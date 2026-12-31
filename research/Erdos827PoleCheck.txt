@@ -1,0 +1,13 @@
+Counter({'two': 341173, 'HC': 217, 'HH': 159})
+012-012 379 [('contact', 4), ('flip', 3), ('stationary', 372)]
+012-013 884 [('contact', 4), ('flip', 16), ('norm', 16), ('rational', 22), ('stationary', 826)]
+012-015 379 [('contact', 4), ('flip', 3), ('stationary', 372)]
+012-021 374 [('contact', 4), ('flip', 3), ('stationary', 367)]
+012-023 717 [('contact', 8), ('flip', 9), ('norm', 7), ('rational', 5), ('stationary', 688)]
+012-025 374 [('contact', 4), ('flip', 3), ('stationary', 367)]
+0123-014 1690 [('contact', 4), ('degree', 1), ('flip', 27), ('norm', 86), ('rational', 98), ('stationary', 1474)]
+0123-015 969 [('contact', 4), ('flip', 22), ('norm', 28), ('rational', 40), ('stationary', 875)]
+0123-041 1593 [('contact', 4), ('flip', 27), ('norm', 104), ('rational', 62), ('stationary', 1396)]
+0123-042 1489 [('contact', 14), ('degree', 1), ('flip', 30), ('norm', 85), ('odd pole', 3), ('rational', 50), ('stationary', 1303), ('two limits', 3)]
+0123-045 907 [('contact', 4), ('flip', 22), ('norm', 40), ('rational', 24), ('stationary', 817)]
+total 9755 [('contact', 58), ('degree', 2), ('flip', 165), ('norm', 366), ('odd pole', 3), ('rational', 301), ('stationary', 8857), ('two limits', 3)]

@@ -1,0 +1,9 @@
+metric3 0 {'curves': 44, 'candidate-max-degree': 4, 'raw': 216, 'vertices': 197, 'pair-exact': 19, 'edges': 7, 'pairs': 19306, 'cliques-3': 0}
+metric3 1 {'curves': 45, 'candidate-max-degree': 4, 'raw': 225, 'vertices': 206, 'pair-exact': 23, 'edges': 7, 'pairs': 21115, 'cliques-3': 0}
+metric3 2 {'curves': 46, 'candidate-max-degree': 4, 'raw': 234, 'vertices': 213, 'pair-exact': 27, 'edges': 7, 'pairs': 22578, 'cliques-3': 0}
+metric3 3 {'curves': 42, 'candidate-max-degree': 4, 'raw': 256, 'vertices': 217, 'pair-exact': 33, 'edges': 12, 'pairs': 23436, 'cliques-3': 1, 'cliques-4': 0}
+metric3 4 {'curves': 42, 'candidate-max-degree': 4, 'raw': 251, 'vertices': 217, 'pair-exact': 33, 'edges': 12, 'pairs': 23436, 'cliques-3': 1, 'cliques-4': 0}
+GP8 1 marks 16 zero 0 {'all': 32, 'expected': 96, 'tables_with_triple': 32, 'maxsize': 206, 'maxdegree': 4, 'edges_checked': 96}
+GP8 2 marks 22 zero 8 {'all': 40, 'expected': 112, 'tables_with_triple': 32, 'maxsize': 89, 'maxdegree': 8, 'edges_checked': 104}
+GP8 3 marks 16 zero 12 {'all': 60, 'expected': 180, 'tables_with_triple': 60, 'maxsize': 121, 'maxdegree': 8, 'edges_checked': 180}
+GP8 4 marks 16 zero 12 {'all': 60, 'expected': 180, 'tables_with_triple': 60, 'maxsize': 135, 'maxdegree': 8, 'edges_checked': 180}

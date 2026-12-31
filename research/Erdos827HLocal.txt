@@ -1,0 +1,12 @@
+Squared magnitudes: 30 candidates, all 435 pairs excluded.
+p 1000003 projection 132 only anchor multiplicities 9; residual 60 simple points on H; pure polynomial 60
+Squared magnitudes: 30 candidates, all 435 pairs excluded.
+p 1000039 projection 132 only anchor multiplicities 9; residual 60 simple points on H; pure polynomial 60
+p 1000003 c 1729 anchors [(0, 0), (1, 0), (7, 13), (8, 13), (18, 31)]
+D 1756 local checks Counter({'merged': 5, (0, 2): 2, (3, 1): 2, (3, 2): 2, 'iso': 2, (0, 1): 2})
+positions 490 edges 112 max degree 54 4-cliques excluded Counter({'common mirror': 2, 'good five': 2})
+Off H, at most THREE additional points beyond point 4.
+p 1000039 c 22217 anchors [(0, 0), (1, 0), (29, 53), (30, 53), (83, 103)]
+D 1756 local checks Counter({'merged': 5, (0, 2): 2, (3, 2): 2, (0, 1): 2, 'iso': 2, (3, 1): 2})
+positions 490 edges 112 max degree 54 4-cliques excluded Counter({'common mirror': 2, 'good five': 2})
+Off H, at most THREE additional points beyond point 4.

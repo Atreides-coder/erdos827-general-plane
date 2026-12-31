@@ -1,0 +1,9 @@
+18.87 023:123 124:234 015:125 014:045 235:345
+old u - v*h (u,v,h,x) (1517, 37, 41, 1) cubic 40438*x^3 + 693834*x^2 + 213826*x + 604743
+root 107835 windows 10 all 39 seeds in 0124 rejected
+root 375785 windows 10 all 39 seeds in 0124 rejected
+root 472595 windows 10 all 39 seeds in 0124 rejected
+old 2*u*v*h - u*v + u*h - v^2*h + v*h^2 - 2*v*h (u,v,h,x) (375247, 37, 41, 14) cubic 789161*x^3 + 360026*x^2 + 853055*x + 577392
+root 36892 windows 10 all 39 seeds in 0124 rejected
+root 127250 windows 10 all 39 seeds in 0124 rejected
+root 761494 windows 10 all 39 seeds in 0124 rejected

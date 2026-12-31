@@ -1,0 +1,5 @@
+faces and colors: 210 14
+windows with one or two labels: {1: 618, 2: 162}
+distinct supports selected: 196
+anchor size 4 full column rank, by observer count: {0: 445, 5: 240, 7: 30}
+anchor size 5 full column rank, by observer count: {0: 1095, 5: 180, 7: 12}

@@ -1,0 +1,7 @@
+GP, unmarked. Bad / good: 4 1283
+Only equalities: [((0, 1, 5), (0, 2, 3)), ((0, 1, 6), (1, 2, 3)), ((0, 1, 7), (0, 2, 4)), ((0, 1, 8), (1, 2, 4))]
+10-row systems: 286 exact solutions checked, 286 full column ranks on the first six columns
+Monic gcd of the two actual quartics: T - 53/68
+Unmarked all-bad threshold: 858 double edges, 858 incident edge pairs, >=96 centers with a pair
+Nonidentity checks, unrestricted / all clean: 27 18
+Base 01, all 495 pairs of products, nonconstant gcds (c,d,e,degree): [(2, 3, 4, 2)]

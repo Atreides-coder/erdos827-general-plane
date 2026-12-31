@@ -1,0 +1,16 @@
+L, a, b = 538919620766813/735000000000 63950517/109375000 191851551/1093750000
+p>=81, J>=162; before the star check, q<= 96
+B>=375, B+C>=569
+max intersection pairs by (size,star) [((4, False), 4), ((4, True), 6), ((5, False), 7), ((5, True), 10), ((6, False), 11), ((6, True), 15), ((7, False), 9)]
+components 1 size lists 4 min unique 3
+components 2 size lists 10 min unique 5
+components 3 size lists 19 min unique 5
+components 4 size lists 31 min unique 6
+components 5 size lists 41 min unique 20
+components 6 size lists 48 min unique 36
+components 7 size lists 49 min unique 53
+components 8 size lists 26 min unique 70
+components 9 size lists 0 min unique None
+components 10 size lists 0 min unique None
+before matching check [((4, 4, 4), 11), ((4, 4, 5), 12), ((4, 4, 6), 13), ((4, 6, 6), 15), ((4, 4, 4, 4), 15), ((4, 4, 4, 5), 17), ((4, 4, 4, 6), 20), ((4, 4, 5, 5), 20)]
+No case avoids both alternatives.

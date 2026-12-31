@@ -1,0 +1,45 @@
+sample 1000003 8 -8 11 -11 17 -17
+job 1506 3426 4
+job 1506 2634 4
+job 0615 2634 2
+job 0256 1346 2
+job 0256 3416 4
+raw 132 orbits 5
+ok 26341506
+budget X 26341506 0 exceptions 0
+ok 26341506
+budget X 26341506 0 exceptions 0
+ok 34160256
+budget X 34160256 0 exceptions 0
+ok 34160256
+budget X 34160256 0 exceptions 0
+ok 34160256
+budget X 34160256 0 exceptions 0
+ok 34261506
+budget X 34261506 0 exceptions 0
+ok 34261506
+budget X 34261506 0 exceptions 0
+ok 13460256
+budget X 13460256 0 exceptions 0
+ok 13460256
+budget X 13460256 0 exceptions 0
+ok 34261506
+budget X 34261506 0 exceptions 0
+ok 34160256
+budget X 34160256 0 exceptions 0
+ok 26340615
+budget X 26340615 0 exceptions 0
+ok 26340615
+budget X 26340615 0 exceptions 0
+ok 26341506
+budget X 26341506 0 exceptions 0
+ok 26341506
+budget X 26341506 0 exceptions 0
+ok 34261506
+budget X 34261506 0 exceptions 0
+clear X 16
+budget 0 16
+n 2 16
+Q(a,b,c) 5 systems, total length 16
+F1000003 simple and admissible 5 systems, total length 16
+graphs at six edges (empty triples, triangles, overlap) {"2,1,2":360,"2,2,2":90,"2,0,0":60,"0,2,-":10}

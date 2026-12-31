@@ -1,0 +1,11 @@
+mixed 0 0 0 mandatory 9 left 29 weight 130/6 lower 40 states 1
+mixed 0 0 1 mandatory 10 left 25 weight 38/2 lower 39 states 1
+mixed 0 1 0 mandatory 9 left 29 weight 20/1 lower 39 states 2592
+mixed 0 1 1 mandatory 10 left 25 weight 36/2 lower 39 states 2834
+mixed 1 0 0 mandatory 9 left 29 weight 42/2 lower 39 states 1
+mixed 1 0 1 mandatory 10 left 26 weight 38/2 lower 39 states 1
+same 0 0 0 mandatory 6 left 35 weight 252/12 lower 34 states 164
+same 1 0 0 mandatory 6 left 35 weight 251/12 lower 34 states 2099
+split 0 0 0 mandatory 6 left 35 weight 86/4 lower 34 states 1
+split 1 0 0 mandatory 6 left 35 weight 44/2 lower 34 states 1
+split 1 1 0 mandatory 6 left 35 weight 111/5 lower 35 states 1

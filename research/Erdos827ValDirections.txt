@@ -1,0 +1,8 @@
+1 old 1
+2 collinear, 1 and 0
+3 h_1x at (7,11,13) -14399/563 outside support 9571
+4 h_1x at (7,11,13) -9919/4643 outside support 4643
+5 collinear, 1 and 2
+6 h_1x at (7,11,13) -19019/6823 outside support 129637
+7 h_1x at (7,11,13) -77077/4513 outside support 4513
+8 collinear, 1 and 3

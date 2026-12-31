@@ -1,0 +1,2 @@
+stress determinant nonzero terms: 10104
+degree: 18 difference terms: 0

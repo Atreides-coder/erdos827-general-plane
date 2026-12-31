@@ -1,0 +1,12 @@
+block size, distribution of distinct swaps 2 {1: 45}
+block size, distribution of distinct swaps 3 {3: 60}
+block size, distribution of distinct swaps 4 {3: 15}
+block size, distribution of distinct swaps 5 {}
+abstract six-point reusable edges [(0, 1), (0, 3), (0, 5), (1, 2), (1, 4), (2, 3), (2, 4), (3, 5), (4, 5)]
+cube dimension, minimum boundaries 3 [0, 3, 4, 5, 4, 5, 4]
+cube dimension, minimum boundaries 4 [0, 4, 6, 8, 8, 10, 10, 10, 8, 10, 10, 10, 8]
+successful incidence cap, deficit 960 384
+fully unmarked graph, edges, forced changes of both 25740 10296
+nongeometric control, unchanged edges 960
+CNF 9362 135947
+verified 186716 RUP clauses

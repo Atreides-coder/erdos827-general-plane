@@ -1,0 +1,13 @@
+triples 1 types 1
+triples 2 types 1
+triples 3 types 2
+triples 4 types 4
+  (points,max_degree,pairs):frequency [((9, 2, 3), 2), ((9, 3, 4), 1), ((9, 4, 6), 1)]
+triples 5 types 9
+  (points,max_degree,pairs):frequency [((10, 2, 5), 1), ((11, 2, 4), 2), ((11, 3, 5), 3), ((11, 3, 6), 1), ((11, 4, 7), 1), ((11, 5, 10), 1)]
+triples 6 types 22
+  (points,max_degree,pairs):frequency [((12, 2, 6), 2), ((12, 3, 7), 1), ((13, 2, 5), 4), ((13, 3, 6), 6), ((13, 3, 7), 3), ((13, 4, 8), 3), ((13, 4, 9), 1), ((13, 5, 11), 1), ((13, 6, 15), 1)]
+triples 7 types 2
+  (points,max_degree,pairs):frequency [((13, 2, 8), 1), ((13, 3, 9), 1)]
+triples 8 types 0
+(min J, max q, min p) (142, 166, 71)

@@ -1,0 +1,10 @@
+1000003 [2, 3, 5, 7] infinity OK
+projection 2244 fibres 726 simple 716 on H 52, off H 664
+H 54
+edges meeting off H 220 degrees [(0, 456), (1, 200), (3, 8)]
+All 8 degree-three vertices lose both antipodal neighbours by the mirror-circle identity.
+1000039 [11, 19, 23, 29] infinity OK
+projection 2244 fibres 726 simple 716 on H 52, off H 664
+H 54
+edges meeting off H 220 degrees [(0, 456), (1, 200), (3, 8)]
+All 8 degree-three vertices lose both antipodal neighbours by the mirror-circle identity.

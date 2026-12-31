@@ -1,0 +1,31 @@
+center caps 0 0 2 4 8 12 18 16 15 15 14 15 12 12
+partition caps 0 0 2 4 8 12 18 18 20 22 26 30 36 36
+12 all bounded: extra 28 at [[[7,5],0]]
+{
+  n: 12,
+  cases: 27,
+  M: 30,
+  need: 552,
+  Q: 228,
+  upper: 226,
+  checks: [
+    17, 17, 17, 16, 15,
+    14, 15, 16, 17, 18,
+    19, 19
+  ]
+}
+{
+  n: 13,
+  cases: 34,
+  M: 39,
+  need: 936,
+  Q: 344,
+  upper: 270,
+  checks: [
+    55, 38, 31, 27, 26, 26,
+    26, 27, 27, 27, 27, 27,
+    27
+  ]
+}
+13, r=0..3 [ 270, 294, 316, 344 ] only equality sizes [ [ 6, 4 ] ]
+13, extra line occupancy bounds checked 920

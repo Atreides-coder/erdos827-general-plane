@@ -1,0 +1,2 @@
+p 1000003 blocked shared-edge failures [(((1, 2), (3, 4)), 1), (((1, 3), (2, 4)), 4), (((1, 4), (2, 3)), 4)] surviving reflection pairs 4
+p 1000039 blocked shared-edge failures [(((1, 2), (3, 4)), 1), (((1, 3), (2, 4)), 4), (((1, 4), (2, 3)), 4)] surviving reflection pairs 4

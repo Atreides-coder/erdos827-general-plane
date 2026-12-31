@@ -1,0 +1,108 @@
+Lean
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'E827.Direction.direction_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.label_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.four_direction_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.six_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.hit_of_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.observer_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Integral checks
+circle determinants [6, -8, 30, 18, -26] angle (dot,det) (3, -1) (-3, -3)
+squared radii ABC=25/2 ABD=5 ABE=65/18 ACD=13/2 ACE=1/2 ADE=25/2 BCD=65/16 BCE=65/2 BDE=325/36 CDE=325/2
+tree 014 024 134 234 labelled 15
+tree 013 024 134 234 labelled 60
+tree 034 135 245 345 labelled 120
+tree 025 135 245 345 labelled 360
+tree 024 135 245 345 labelled 360
+no compact support, q<=5, (q,J,m,k,s): [(5, 188, 94, 0, 4)]
+Abstract direction and eight anchors
+direction comparisons: 756 old: 60 new: 8
+covered five-sets: 126 transverse: 16 forbidden six-tuples: 0
+mod 509, w: (1, 328, 457, 493, 28, 230, 486, 211) r, A, B, A^2-rB^2: (228, 422, 455, 349)
+No X produces these eight H marks on the stated anchors.
+Counter({'nonparallel': 624, 'right angles': 24})
+Support counts
+totals n=5 4 ordered+oriented 128
+totals n=6 2135 ordered+oriented 101312
+totals n=7 26715 ordered+oriented 1275176
+totals n=8 67781 ordered+oriented 3243872
+5 128
+6 101312
+7 1275176
+8 3243872
+Regeneration
+Checked all archived covers, private sets and the 941 prior types. Counter({55: 23224, 54: 880, 53: 56, 52: 4, 50: 1})
+n=6 bases=1 nodes=8 labeled=3 types=1
+n=7 bases=1 nodes=1691 labeled=384 types=15
+n=8 bases=15 nodes=207263 labeled=15432 types=122
+n=9 bases=122 nodes=312723437 labeled=13901350 types=11049
+n=10 bases=11049 nodes=82476635 labeled=597596 types=24165
+Regenerated the complete archive.
+n=11 bases=24165 nodes=135039444 labeled=135850 types=4947
+[((84, False), 3), ((86, False), 218), ((86, True), 11), ((87, False), 4675), ((87, True), 40)]
+51 prefixes, 313901 nodes, 1 covered, 0 left
+Twelve-point cost
+[(84, 3), (86, 229), (87, 4715)]
+[(84, 3), (86, 59), (87, 49)]
+[(84, 1), (86, 18), (87, 49)]
+[(84, 18), (86, 20), (87, 49)]
+87 prefixes, 9432020 nodes, 63222 covered, 1644 left
+Remaining budgets tested [(0, 1), (1, 1009), (2, 616), (3, 18)]
+One 132-block table, every block has at least 3 private pentads.
+27 45 54 71 92 101 102 105 114 135 156 170 177 195 204 212 216 270 277 291 312 329 338 360 368 393 402 420 449 450 525 534 547 556 564 568 586 593 650 657 673 674 708 712 720 771 792 801 802 836 900 928 1038 1045 1059 1080 1098 1100 1105 1108 1161 1170 1188 1220 1248 1285 1290 1298 1304 1313 1316 1346 1410 1416 1424 1539 1560 1572 1576 1584 1601 1602 1668 1793 1796 1856 2061 2067 2074 2083 2092 2097 2122 2132 2136 2186 2196 2200 2212 2216 2224 2241 2242 2310 2313 2316 2338 2340 2369 2433 2496 2565 2569 2572 2594 2626 2656 2690 2824 2832 3075 3089 3092 3105 3106 3140 3144 3152 3204 3360 3586 3712
+Six points (Singular)
+label orbits 676 phase branches 1652
+survivors Counter({(2, 4): 486, (1, 4): 228, (4, 4): 20, (1, 5): 2})
+verified residual basis 665
+verified residual basis 677
+4 0 40 []
+4 40 40 []
+4 80 40 []
+4 120 40 []
+4 160 40 []
+4 200 40 []
+4 240 40 []
+4 280 40 []
+4 320 40 []
+4 360 40 []
+4 400 40 []
+4 440 40 []
+4 480 40 []
+4 520 40 []
+4 560 40 []
+4 600 40 []
+4 640 40 []
+4 680 40 []
+4 720 14 []
+Verified 734 exclusions and two residual bases.
+Seven points, shared edge only
+label orbits 676 phase branches 1652
+665 1000000007 {'charts': 66, 'local': 180, 'capacity': 30}
+677 1000000007 {'charts': 75, 'local': 210, 'capacity': 21}
+665 1000000009 {'charts': 66, 'local': 180, 'capacity': 30}
+677 1000000009 {'charts': 75, 'local': 210, 'capacity': 21}
+Seven points, mixed hits allowed
+label orbits 676 phase branches 1652
+665 1000000007 37 Counter({'local': 180, 'charts': 66, 'capacity': 30})
+677 1000000007 37 Counter({'local': 210, 'charts': 75, 'capacity': 21})
+665 1000000009 71 Counter({'local': 180, 'charts': 66, 'capacity': 30})
+677 1000000009 71 Counter({'local': 210, 'charts': 75, 'capacity': 21})
+label orbits 676 phase branches 1652
+665 1000000007 516185277 seeds 31 remaining 41
+665 1000000009 844062220 seeds 22 remaining 19
+665 10009 5604 seeds 7 remaining 12
+665 10037 7904 seeds 4 remaining 8
+665 10061 6793 seeds 1 remaining 7
+665 10061 4520 seeds 4 remaining 3
+665 10177 7267 seeds 3 remaining 0
+665 1000000007 pure, rank 79 {1: 192, 2: 240, 3: 160, 4: 60, 5: 12}
+665 1000000009 pure, rank 79 {1: 192, 2: 240, 3: 160, 4: 60, 5: 12}
+677 1000000007 877807898 seeds 40 remaining 32
+677 1000000009 755913868 seeds 13 remaining 19
+677 10061 7972 seeds 11 remaining 8
+677 10067 8998 seeds 5 remaining 3
+677 10069 3654 seeds 2 remaining 1
+677 10093 8777 seeds 1 remaining 0
+677 1000000007 pure, rank 79 {1: 192, 2: 240, 3: 160, 4: 60, 5: 12}
+677 1000000009 pure, rank 79 {1: 192, 2: 240, 3: 160, 4: 60, 5: 12}

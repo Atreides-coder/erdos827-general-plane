@@ -1,0 +1,98 @@
+// Stereographic complex coordinates; both real axes complexified independently.
+ring R=(0,b,e,f),(x,y,t,u),dp;
+proc check(int a){if(a==0){ERROR("assertion");}}
+list z=1+e,b+f,0,1+b;
+list w=1+1/e,1/b+1/f,0,1+1/b;
+proc data(int i)
+{
+  int s=i div 6;
+  int a=(s+1+i%3)%4+1;
+  int h=(s+1+(i+1)%3)%4+1;
+  int c=(s+1+(i+2)%3)%4+1;
+  poly F;
+  intvec common;
+  if(i%6>=3){
+    F=(x-z[a])*(x-z[h])*(w[c]-w[a])*(w[c]-w[h])-(y-w[a])*(y-w[h])*(z[c]-z[a])*(z[c]-z[h]);
+    common=a,h,c;
+  }else{
+    F=(z[a]-z[c])*(z[a]-x)*(w[h]-w[c])*(w[h]-y)-(w[a]-w[c])*(w[a]-y)*(z[h]-z[c])*(z[h]-x);
+    common=a,h;
+  }
+  return(list(F,common));
+}
+proc pair(int i,int j)
+{
+  list g=data(i);list h=data(j);
+  int k,l,p,q;
+  for(k=1;k<=size(g[2]);k++){for(l=1;l<=size(h[2]);l++){if(g[2][k]==h[2][l]){
+     if(p==0){p=g[2][k];}else{q=g[2][k];}
+  }}}
+  check(q>0);
+  poly F=subst(subst(g[1],x,x+z[p]),y,t*x+w[p])/x;
+  poly G=subst(subst(h[1],x,x+z[p]),y,t*x+w[p])/x;
+  poly A=subst(F,x,0); poly B=subst(F,x,1)-A;
+  poly C=subst(G,x,0); poly D=subst(G,x,1)-C;
+  poly old=(z[q]-z[p])*t-(w[q]-w[p]);
+  poly L=(A*D-B*C)/old;
+  check((A*D-B*C)==L*old);
+  check(deg(L)==2);
+  L=L/leadcoef(L);
+  check(deg(gcd(L,diff(L,t)))==0);
+  check(deg(gcd(B,L))==0);
+  // Invert B in the quadratic algebra by taking its conjugate.
+  poly tr=-subst(diff(L,t),t,0);
+  poly conj=subst(B,t,tr-t);
+  poly Nm=reduce(B*conj,std(ideal(L)));
+  check(deg(Nm)==0);
+  poly X=reduce(-A*conj/leadcoef(Nm),std(ideal(L)));
+  poly Y=reduce(t*X,std(ideal(L)));
+  return(list(X+z[p],Y+w[p],L,tr));
+}
+proc cy(poly a,poly h,poly c,poly d,poly j,poly k,poly l,poly m)
+{
+  return((a-c)*(j-l)*(h-m)*(k-d)-(h-d)*(k-m)*(a-l)*(j-c));
+}
+proc one(int i,int j,int a,int h,int c)
+{
+  list D=pair(i,j);
+  poly V=cy(D[1],D[2],z[a+1],w[a+1],z[h+1],w[h+1],z[c+1],w[c+1]);
+  check(reduce(V,std(ideal(D[3])))==0);
+  "single",i,j;
+}
+proc two(int i,int j,int a,int h)
+{
+  list D=pair(i,j);
+  poly X=subst(D[1],t,D[4]-t);poly Y=subst(D[2],t,D[4]-t);
+  poly V=cy(D[1],D[2],X,Y,z[a+1],w[a+1],z[h+1],w[h+1]);
+  check(reduce(V,std(ideal(D[3])))==0);
+  "double",i,j;
+}
+one(4,15,2,1,0);
+one(9,17,2,1,0);
+one(17,22,3,2,0);
+one(15,23,3,2,1);
+one(4,23,3,1,0);
+one(5,10,2,1,0);
+one(9,22,3,1,0);
+one(3,11,3,1,0);
+two(5,19,2,1);
+two(9,20,2,0);
+two(17,23,2,1);
+two(5,11,2,1);
+two(3,14,3,1);
+two(13,22,1,0);
+two(3,10,2,0);
+two(15,22,2,0);
+two(17,18,1,0);
+two(5,23,1,0);
+two(4,19,2,1);
+two(11,12,3,0);
+two(15,18,1,0);
+two(10,20,2,0);
+two(4,14,3,1);
+two(9,12,3,0);
+two(13,23,1,0);
+two(10,22,1,0);
+two(3,15,1,0);
+two(11,17,1,0);
+quit;

@@ -1,0 +1,17 @@
+2026-12-14
+Ran in two stages. Recomputed resultants / factors checked against saved factor lists, then certificates verified against those lists. The published entry point performs both stages inline.
+resultants and factor lists all independently recomputed
+500 {'forbidden': 6, 'win': 504, 'no-real': 24, 'same': 2, 'circle': 1}
+1000 {'forbidden': 11, 'win': 1004, 'no-real': 27, 'same': 2, 'circle': 1}
+1500 {'forbidden': 21, 'win': 1509, 'no-real': 40, 'same': 9, 'circle': 3, 'infield': 13, 'empty': 2, 'line': 1}
+2000 {'forbidden': 27, 'win': 2016, 'no-real': 41, 'same': 15, 'circle': 3, 'infield': 37, 'empty': 6, 'line': 2}
+2500 {'forbidden': 45, 'win': 2519, 'no-real': 51, 'same': 21, 'circle': 3, 'infield': 62, 'empty': 6, 'line': 2}
+3000 {'forbidden': 52, 'win': 3019, 'no-real': 72, 'same': 25, 'circle': 3, 'infield': 62, 'empty': 6, 'line': 2}
+3500 {'forbidden': 59, 'win': 3522, 'no-real': 91, 'same': 30, 'circle': 5, 'infield': 62, 'empty': 6, 'line': 2}
+4000 {'forbidden': 71, 'win': 4024, 'no-real': 116, 'same': 32, 'circle': 5, 'infield': 78, 'empty': 8, 'line': 2}
+4500 {'forbidden': 91, 'win': 4527, 'no-real': 124, 'same': 33, 'circle': 5, 'infield': 81, 'empty': 10, 'line': 2}
+5000 {'forbidden': 108, 'win': 5027, 'no-real': 148, 'same': 42, 'circle': 5, 'infield': 81, 'empty': 10, 'line': 2}
+5500 {'forbidden': 129, 'win': 5530, 'no-real': 189, 'same': 49, 'circle': 6, 'infield': 94, 'empty': 11, 'line': 2}
+verified 5517 6038 {'forbidden': 134, 'win': 5547, 'no-real': 194, 'same': 49, 'circle': 7, 'infield': 94, 'empty': 11, 'line': 2}
+Independent derivative and window checks (number of successful windows: number of root pairs)
+Counter({3: 5557, 1: 24, 2: 22}) 5603

@@ -1,0 +1,61 @@
+epsilon 1 c,d [(254999, 248337), (745013, 84999)]
+xcefu factors 18 max t,q degrees 16 18
+lcefu factors 18 max t,q degrees 16 18
+cdefu factors 24 max t,q degrees 16 20
+xlceu factors 30 max t,q degrees 12 14
+xldeu factors 30 max t,q degrees 12 14
+xdefu factors 18 max t,q degrees 16 18
+ldefu factors 18 max t,q degrees 16 18
+distinct 21 projection 34
+q factor x gcd 70 legal 0
+q factor x + 1000001 gcd 46 legal 0
+q factor x + 117062 gcd 18 legal 0
+q factor x + 162212 gcd 30 legal 0
+q factor x + 186670 gcd 2 legal 0
+q factor x + 250001 gcd 18 legal 0
+q factor x + 4 gcd 18 legal 0
+q factor x + 401618 gcd 0 legal 0
+q factor x + 586157 gcd 2 legal 0
+q factor x + 632940 gcd 18 legal 0
+q factor x + 718358 gcd 2 legal 0
+q factor x + 745457 gcd 2 legal 0
+q factor x + 769059 gcd 18 legal 0
+q factor x + 783956 gcd 2 legal 0
+q factor x + 818225 gcd 2 legal 0
+q factor x + 855946 gcd 18 legal 0
+q factor x^2 + 250011*x + 7 gcd 0 legal 0
+q factor x^2 + 417144*x + 416431 gcd 2 legal 0
+q factor x^4 + 834070*x^3 + 993129*x^2 + 961221*x + 932950 gcd 0 legal 0
+q factor x^5 + 337791*x^4 + 223192*x^3 + 500428*x^2 + 66824*x + 377877 gcd 30 legal 0
+q factor x^5 + 597640*x^4 + 292297*x^3 + 790599*x^2 + 302593*x + 448803 gcd 0 legal 0
+epsilon -1 c,d [(254999, 248337), (745013, 84999)]
+xcefu factors 18 max t,q degrees 16 20
+lcefu factors 18 max t,q degrees 16 20
+cdefu factors 26 max t,q degrees 16 24
+xlceu factors 30 max t,q degrees 12 16
+xldeu factors 30 max t,q degrees 12 16
+xdefu factors 18 max t,q degrees 16 20
+ldefu factors 18 max t,q degrees 16 20
+distinct 22 projection 42
+q factor x gcd 70 legal 0
+q factor x + 1000001 gcd 0 legal 0
+q factor x + 117062 gcd 18 legal 0
+q factor x + 144057 gcd 18 legal 0
+q factor x + 230944 gcd 18 legal 0
+q factor x + 256260 gcd 2 legal 0
+q factor x + 311056 gcd 30 legal 0
+q factor x + 316660 gcd 2 legal 0
+q factor x + 395208 gcd 2 legal 0
+q factor x + 412229 gcd 0 legal 0
+q factor x + 536838 gcd 0 legal 0
+q factor x + 583335 gcd 18 legal 0
+q factor x + 632940 gcd 18 legal 0
+q factor x + 715171 gcd 30 legal 0
+q factor x + 837782 gcd 0 legal 0
+q factor x + 999991 gcd 18 legal 0
+q factor x^11 + 407605*x^10 + 757173*x^9 + 255505*x^8 + 90875*x^7 + 886091*x^6 + 537400*x^5 + 789569*x^4 + 94575*x^3 + 808467*x^2 + 495721*x + 928104 gcd 0 legal 0
+q factor x^2 + 985535*x + 257960 gcd 30 legal 0
+q factor x^3 + 156874*x^2 + 313751*x + 235012 gcd 2 legal 0
+q factor x^3 + 972383*x^2 + 110953*x + 389048 gcd 2 legal 0
+q factor x^3 + 987939*x^2 + 95397*x + 404604 gcd 2 legal 0
+q factor x^4 + 154910*x^3 + 4755*x^2 + 822894*x + 920275 gcd 30 legal 0

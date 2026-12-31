@@ -1,0 +1,16 @@
+4-cycle: circle rows, minors, exact quotient, both resultants and direct elimination checked.
+Rectangle: norm product and factored radius equation checked.
+vertices 4 edges <= 3
+vertices 5 edges <= 4
+vertices 6 edges <= 6
+vertices 7 edges <= 7
+vertices 8 edges <= 9
+8-point link 0 2 edges 4 windows 4 loss 2
+8-point link 1 1 edges 3 windows 2 loss 2
+8-point link 2 0 edges 2 windows 1 loss 1
+8-point link 2 1 edges 4 windows 5 loss 0
+8-point link 3 0 edges 3 windows 3 loss 0
+Last two links: all 16 common neighbourhoods rejected.
+Observation 0 paired paths 1 completions 1712 minimum 2s 2
+Observation 0 paired paths 2 completions 107 minimum 2s 4
+Observation 1 paired paths 1 completions 22 minimum 2s 1

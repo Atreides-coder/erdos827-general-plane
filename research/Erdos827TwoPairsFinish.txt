@@ -1,0 +1,6 @@
+Squared magnitudes: 30 candidates, all 435 pairs excluded.
+1000003 complete 2 projection 157 on/off 8 8 rejected pairs 480 first rejecting triple [(5, 400), (7, 32), (10, 40), (20, 8)]
+1000003 complete 3 projection 157 on/off 8 8 rejected pairs 480 first rejecting triple [(5, 400), (7, 32), (10, 40), (20, 8)]
+Squared magnitudes: 30 candidates, all 435 pairs excluded.
+1000039 complete 11 projection 157 on/off 8 8 rejected pairs 480 first rejecting triple [(5, 400), (7, 32), (10, 40), (20, 8)]
+1000039 complete 19 projection 157 on/off 8 8 rejected pairs 480 first rejecting triple [(5, 400), (7, 32), (10, 40), (20, 8)]

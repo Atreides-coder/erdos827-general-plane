@@ -1,0 +1,14 @@
+OK Erdos827SevenSpread
+OK Erdos827NineSpread
+OK Erdos827NineSpreadPure
+OK Erdos827ColorBudget
+0 1 19 0
+0 2 159 0
+0 3 684 0
+0 4 1524 -1
+2 1 18 3
+2 2 598 7
+1 1 19 1
+1 2 670 4
+1 3 22236 6
+OK Erdos827SevenRecords

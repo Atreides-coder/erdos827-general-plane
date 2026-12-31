@@ -1,0 +1,10 @@
+all pair cliques 12
+triple (4, 47, 159) {'GP': True, 'tested': 56, 'good': [], 'marked': 30, 'success': True}
+1 {'GP': True, 'tested': 56, 'good': [], 'marked': 56, 'success': True}
+2 {'GP': True, 'tested': 56, 'good': [], 'marked': 48, 'success': True}
+3 {'GP': True, 'tested': 56, 'good': [], 'marked': 44, 'success': True}
+4 {'GP': True, 'tested': 56, 'good': [], 'marked': 44, 'success': True}
+13 point control 1287 1287 0
+GP controls and singular denominator test passed
+degree-8 single-point tests 16 incident edges 0 {'curves': 45, 'candidate-max-degree': 8, 'raw': 99, 'vertices': 90, 'pair-exact': 22, 'edges': 11, 'pairs': 4005, 'cliques-3': 2, 'cliques-4': 0}
+six common neighbors check passed

@@ -1,0 +1,4 @@
+GP, V rank 5; kept 161/286 q and 63/78 squared distances
+Recovered 15/15 squared distances from 7 centers each
+Recovered 105/105 pair entries, 20/20 triple entries (3 routes each)
+Direct comparison with original: 0 discrepancies

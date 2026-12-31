@@ -1,0 +1,2 @@
+pair: 16 P, 11 K, 44 N >= 1368, N >= 32
+three deletions: 101 P, 47 K, 8 missing-window columns, 984 p <= 79182 < 79704

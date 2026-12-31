@@ -1,0 +1,13 @@
+Twice the local score 5 False [96, 106, 106, 96, 96]
+Twice the local score 5 True [104, 116, 116, 104, 104]
+Twice the local score 6 False [96, 106, 109, 105, 108]
+Twice the local score 6 True [98, 113, 110, 107, 110]
+Twice the local score 7 False [96, 106, 116, 108, 112]
+Twice the local score 7 True [92, 110, 108, 104, 108]
+Upper bounds for 8W by stable count [1005, 976, 956, 984, 988, 920, 924, 928, 932, 864]
+Both brackets and the sign change are exact; common 4R² = 495/16.
+Admissible squared-magnitude products below/above one: [(6, 0), (21, 0), (27, 9), (1, 20), (0, 6)]
+Certified five-set coverage {'shared edge': 600, 'five labels': 192}
+Seven-anchor mark distribution {10: 192, 20: 480, 30: 120}
+Minimum-mark anchor / external label pairs 960
+Four binary example brackets and ten disjoint intervals verified.

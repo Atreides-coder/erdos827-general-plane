@@ -1,0 +1,18 @@
+K5 decompositions, fixed first matching: 6 2
+01=23 02=14 03=24 04=13 12=34
+01=23 02=34 03=14 04=12 13=24
+extreme edges, possible repeated maxima: [ '01', '04', '34' ] 1
+extreme edges, possible repeated maxima: [ '02', '04', '24' ] 0
+partitions, disjoint triples, non-full maximum: 52 17314 8
+duplicate pair sums, hit triples, least-hit upper: 3 7 2
+five-subset counts by outside labels: [ 1, 40, 280, 560, 350, 56 ]
+12-point IVT bracket for b: 7897605898758269252213355 7897605898758269293846719 scale 100000000000000000000000000
+different radii, bad five-sets, unmarked five-sets: 47 792 192
+12-point control: triples fully covered by old edges -> anchor sets { '5': 192 }
+unaugmentable neighbor patterns, triples guaranteed 4 220
+{ n: 12, marks: 255, max: 2, unmarked: 192, good: 0, all: 792 }
+{ n: 13, marks: 315, max: 2, unmarked: 432, good: 0, all: 1287 }
+11 extra comparisons, all on different unmarked five-sets
+Parity certificate: 28 terms, reversed factors 13
+Abstract table: simultaneous double switches 15 real upper bound 7
+Two overlapping marks, normalized cases, possible coverage 4 [ 13 ]

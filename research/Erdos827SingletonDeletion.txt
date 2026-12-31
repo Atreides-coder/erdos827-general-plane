@@ -1,0 +1,66 @@
+deletion groups 2+2 5b <= 27
+deletion groups 2+1+1 5b <= 27
+deletion groups 1+1+1+1 5b <= 22
+deletion groups 2+2+1 5b <= 20
+deletion groups 2+1+1+1 5b <= 20
+deletion groups 1+1+1+1+1 5b <= 18
+six mirror projections checked 745849
+component bounds on 11 vertices 81
+component bounds on 12 vertices 127
+A size, states, 4 times upper bound 0 1 4983
+A size, states, 4 times upper bound 1 2 5046
+A size, states, 4 times upper bound 2 7 5059
+A size, states, 4 times upper bound 3 18 5112
+A size, states, 4 times upper bound 4 50 5086
+A size, states, 4 times upper bound 5 118 5120
+A size, states, 4 times upper bound 6 301 5094
+A size, states, 4 times upper bound 7 683 5100
+A size, states, 4 times upper bound 8 1617 5045
+A size, states, 4 times upper bound 9 3606 5040
+A size, states, 4 times upper bound 10 8151 4968
+A size, states, 4 times upper bound 11 17726 4940
+A size, states, 4 times upper bound 12 39043 4818
+A size, states, 4 times upper bound 13 83385 4710
+critical set, inside, degree cap 3 false 3
+critical set, inside, degree cap 3 true 4
+critical set, inside, degree cap 4 false 2
+critical set, inside, degree cap 4 true 3
+12-point contradiction 2 30 205 8340 < 8712
+12-point contradiction 3 28 219 8448 < 8712
+12-point contradiction 4 24 240 8496 < 8712
+t<=5, all and triangle-free [ 96, 76 ]
+two partners: d, mirror bound, upper 3 13 8508
+two partners: d, mirror bound, upper 4 9 8640
+two partners: d=2, upper 8334
+nine-vertex graph test 23
+eleven-point graph test [ 23, 29, 35, 49, 62 ]
+22 27
+211 27
+221 20
+1111 22
+2111 20
+11111 18
+mirror maximum 5
+relaxed total upper bound 1280
+unrounded twelve-point upper 3 8508
+unrounded twelve-point upper 4 8652
+ten vertex graphs, counts and ceil(6*(W-2q)/m) [ 23, 29, 35, 49, 62 ] [ 3, 3, 3, 5, 5 ]
+ten anchor contradiction, d, bound, required 0 378 462
+ten anchor contradiction, d, bound, required 1 378 462
+ten anchor contradiction, d, bound, required 2 422 462
+ten anchor contradiction, d, bound, required 3 200 210
+ten anchor contradiction, d, bound, required 4 196 210
+cross edges, observer upper 0 7
+cross edges, observer upper 1 7
+cross edges, observer upper 2 7
+cross edges, observer upper 3 7
+cross edges, observer upper 4 7
+binary count contradiction d, upper times 3 0 1122 < 1386
+binary count contradiction d, upper times 3 1 1122 < 1386
+binary count contradiction d, upper times 3 2 1278 < 1386
+binary count contradiction d, upper times 3 3 1338 < 1386
+binary count contradiction d, upper times 3 4 1378 < 1386
+nine vertex path counts, twice maximum 23 480 < 504
+small pivot graph vertices and count 7 11
+small pivot graph vertices and count 8 18
+full chain window count and conditional row cap 1287 4096

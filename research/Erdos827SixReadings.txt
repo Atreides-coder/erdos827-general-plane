@@ -1,0 +1,11 @@
+13 points q rank constraints 3; ties 2 marks 1 tie 123 023 F ['012', '013'] measure ['034', '024', '023', '014', '013', '012']
+GP; all 8 individual five-anchor extensions pass. Dual-end missing 125: 0 discrepancies
+z2,z3,z4 (90, 144, 36) total 270
+rainbow by number of extra points (0, 48, 240, 144, 0, 0)
+all 1287 tested; rainbow 432 bad 855
+1716 partitions: min and max hit counts 150 270
+Every V-full chart: inverse, differential rank and tie tests OK {'bad': 255, 'off': 792, 'good': 240}
+one marked support q rank constraints 3; ties 1 marks 1 tie 124 024 F ['012', '013'] measure ['034', '024', '023', '014', '013', '012']
+orthocentric quadruple: V rank<5 (off chart)
+two marked supports q rank constraints 3; ties 3 marks 2 tie 024 013 F ['012', '013'] measure ['123', '034', '023', '014', '013', '012']
+common vertex q rank constraints 3; ties 1 marks 0 tie 034 012 F ['012', '013'] measure ['123', '024', '023', '014', '013', '012']

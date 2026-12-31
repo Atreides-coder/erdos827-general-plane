@@ -1,0 +1,30 @@
+3.13.14 SymPy 1.14.0
+===== Erdos827WingExample.py
+rank 0 []
+x 0 0
+a 304/3065 832/3065
+b 5856750515114472/10913886760908265 -7394789752739424/10913886760908265
+c 26788/41225 -13616/41225
+d 12/25 16/25
+e 261/1930 297/1930
+f 57/290 99/290
+g -592/23425 -156/23425
+h -16/25 12/25
+y 232/3545 416/3545
+L 1/2 0
+M 8/145 344/145
+N 69/1370 483/1370
+marks [[('axy', 'bxy')], [('Lax', 'Lxy')], [('Mbx', 'Mxy')], [('Lcx', 'Ldx')], [('Mcx', 'Mdx')], [('Lex', 'Lfx')], [('Nex', 'Nfx')], [('Lgx', 'Lhx')], [('Mgx', 'Mhx')], [('LMc', 'LMd')], [('LNe', 'LNf')], [('LMg', 'LMh')]]
+Counter({0: 1178, 1: 104, 3: 3, 2: 2}) [[('axy', 'cdx')], [('axy', 'efx')], [('axy', 'ghx')], [('bxy', 'cdx')], [('bxy', 'efx')], [('bxy', 'ghx')], [('cdx', 'efx')], [('cdx', 'ghx')], [('efx', 'ghx')]]
+===== Erdos827WingIndependent.py
+Integer check: 286 noncollinear, 715 nonconcyclic, 1287 windows {0: 1178, 3: 3, 1: 104, 2: 2} unique mixed 9
+component size 5 labels {'one; shared marker': 15, 'one; external equal-radius circle': 174, 'repeated edge': 9, 'mixed': 9}
+component size 6 labels {'one; shared marker': 15, 'one; external equal-radius circle': 174, 'repeated edge': 9, 'mixed': 9}
+===== Erdos827WingCheck.py
+prime 607
+((0, 0), (2, 3)) ((0, 0), (1, 0)) [77, 530] [238, 369] [345, 261, 261, 345]
+((0, 0), (2, 3)) ((1, 0), (2, 3)) [77, 530] [139, 468] [478, 600, 600, 478]
+((1, 0), (2, 3)) ((0, 0), (1, 0)) [287, 320] [238, 369] [215, 391, 391, 215]
+xyabL [287, 320] [238, 369] [370, 75, 150, 457]
+mirror checks 19
+total exact symbolic identities 26

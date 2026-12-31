@@ -1,0 +1,7 @@
+starts 684 rank-pass 666 distinct completions 447
+marks 0 tables 1
+marks 1 tables 432
+marks 3 tables 2
+marks 4 tables 12
+common 7=42 7=76 97=98 97=98 13=97 42=76 forced marks 53 86
+common 7=42 7=76 97=100 11=97 97=100 42=76 forced marks 54 83

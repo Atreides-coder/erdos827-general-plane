@@ -1,0 +1,7 @@
+'E827.Direction.direction_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.label_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.four_direction_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.six_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.hit_of_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E827.Direction.observer_matching' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+prime 1000009081 root 498264558
+heptad 1 good 4-sets, raw seeds, distinct comparison labels
+26 440 518
+[('H', 105), ('M', 193), ('O', 105), ('old', 719)]
+heptad 2 good 4-sets, raw seeds, distinct comparison labels
+26 433 511
+[('H', 105), ('M', 183), ('O', 105), ('old', 709)]
+heptad 3 good 4-sets, raw seeds, distinct comparison labels
+25 414 489
+[('H', 105), ('M', 164), ('O', 105), ('old', 648)]
+heptad 4 good 4-sets, raw seeds, distinct comparison labels
+23 403 472
+[('H', 105), ('M', 160), ('O', 105), ('old', 661)]
+heptad 5 good 4-sets, raw seeds, distinct comparison labels
+23 411 480
+[('H', 105), ('M', 169), ('O', 105), ('old', 707), ('reflected', 11)]
+All five heptads have no extension.

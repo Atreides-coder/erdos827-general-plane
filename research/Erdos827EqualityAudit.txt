@@ -1,0 +1,18 @@
+F 5 1 9 3 2
+Fx 6 1 14 0 4
+Fy 6 1 11 4 2
+obs 6 1 10 4 0
+a 6 1 10 4 0
+c 6 1 10 3 -1
+ce 7 1 12 3 -2
+Fx: strict for all loss counts
+full selection without target: 25964 upper-bound profiles checked
+A p b r f: 9 35 16 7 8
+A p b r f: 9 43 1 5 16
+A p b r f: 10 34 19 9 4
+A p b r f: 10 42 4 7 12
+A p b r f: 11 41 7 9 8
+A p b r f: 12 40 10 11 4
+A p b r f: 14 46 1 13 4
+degrees not excluded by convexity: 0 6 6 6 6 6 6 6 6 6 6 6 6
+degrees not excluded by convexity: 3 3 6 6 6 6 6 6 6 6 6 6 6

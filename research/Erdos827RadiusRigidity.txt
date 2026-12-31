@@ -1,0 +1,47 @@
+adjacent double hits
+  row counts [(9, 715)] direct / propagated 715 0
+  bad / good 4 1283
+  recovered 78 / 78
+  equations / positive-root evaluations 2860 8580 T012 53/68
+changed p014: rank 6, rejected
+parabola 7
+  row counts [(7, 35), (9, 680)] direct / propagated 715 0
+  bad / good 0 1287
+  recovered 78 / 78
+parabola 8
+  row counts [(6, 70), (9, 645)] direct / propagated 715 0
+  bad / good 0 1287
+  recovered 78 / 78
+parabola 12
+  row counts [(2, 495), (9, 220)] direct / propagated 220 495
+  bad / good 0 1287
+  recovered 78 / 78
+parabola 13
+  conic disjoint block rank 3
+  signed affine chart +++++++++++++
+  bad / good 0 1287
+  recovered 78 / 78
+  equations / positive-root evaluations 2860 8580 T012 34/13
+ellipse
+  conic disjoint block rank 3
+  signed affine chart +++++++++++++
+  bad / good 0 1287
+  recovered 78 / 78
+ordinary hyperbola
+  conic disjoint block rank 3
+  signed affine chart +++++++++++++
+  bad / good 0 1287
+  recovered 78 / 78
+ordinary hyperbola, both components
+  conic disjoint block rank 3
+  signed affine chart +-+-+-+-+-+-+
+  bad / good 0 1287
+  recovered 78 / 78
+rectangular hyperbola
+  conic disjoint block rank 2
+  bad / good 0 1287
+abstract control: all 1287 bad, preserves every color under (01)
+shift +1: colors, marks, bad, unmarked windows, full-support pairs therein 16 78 1287 663 845
+dispersed control: 132 changes, all 1287 bad, 187 marked, min incident color difference 5, direction pivots 65+12
+changed color 013: all 1287 bad, shift differences [(0, 1, 3), (0, 2, 12)] four-set multiplicities [((1, 1, 1, 1), 634), ((1, 1, 2), 81)]
+number of vertex classes after color refinement 13

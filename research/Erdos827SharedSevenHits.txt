@@ -1,0 +1,4 @@
+centre 0 families 12107 minimum slack 0
+equality (faces,w,d,m) [((2, 0, 0, 0), 5), ((2, 3, 1, 1), 40), ((2, 6, 2, 2), 30), ((5, 20, 8, 4), 60)]
+centre 6 families 1842 minimum slack 3
+equality (faces,w,d,m) []

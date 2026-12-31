@@ -1,0 +1,32 @@
+minimum 17 [17, 34, 62, 104, 164, 246, 356]
+minimum 18 [18, 36, 66, 110, 174, 261, 377]
+minimum 19 [19, 38, 69, 115, 181, 272, 393]
+support (0, 0, 0, 4) coefficient 79/87 available 1
+support (0, 0, 1, 3) coefficient 4 available 4
+support (0, 1, 0, 3) coefficient 32 available 32
+support (0, 1, 1, 2) coefficient 48 available 48
+support (0, 2, 0, 2) coefficient 144 available 144
+support (0, 2, 1, 1) coefficient 96 available 96
+support (0, 3, 0, 1) coefficient 128 available 128
+support (1, 0, 0, 2) coefficient 24 available 24
+support (1, 0, 1, 1) coefficient 1322/87 available 16
+support (1, 1, 0, 1) coefficient 96 available 96
+subset (0, 3, 0, 4) weight 1237/1392 rhs 18
+subset (1, 1, 1, 3) weight 223/116 rhs 17
+subset (1, 3, 0, 2) weight 23/580 rhs 15
+subset (1, 3, 1, 1) weight 1139/348 rhs 12
+subset (2, 1, 0, 2) weight 3977/1160 rhs 12
+subset (1, 3, 1, 3) weight 2 rhs 60
+subset (2, 2, 0, 3) weight 74/87 rhs 54
+subset (2, 2, 1, 4) weight 9/464 rhs 154
+global bound 55478/145
+support (0, 0, 0, 4) coefficient 5 available 5
+support (0, 1, 0, 3) coefficient 80 available 80
+support (0, 2, 0, 2) coefficient 240 available 240
+support (0, 3, 0, 1) coefficient 160 available 160
+support (1, 0, 0, 2) coefficient 40 available 40
+support (1, 1, 0, 1) coefficient 120 available 120
+subset (0, 3, 0, 4) weight 5 rhs 18
+subset (1, 3, 0, 2) weight 10 rhs 15
+subset (2, 0, 0, 3) weight 5 rhs 16
+global bound 380

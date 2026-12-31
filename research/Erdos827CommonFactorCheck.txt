@@ -1,0 +1,9 @@
+clean link maxima d=0..4 [0, 0, 2, 3, 0]
+before parity: all ranks lower bound, M, minimum s at this row (212, 56, 619)
+rank four lower bound, M (192, 65) upper bound 130
+sextic restrictions, gradients and tangency identity over Z: passed
+k 0 degrees [473497600, 161024000, 217600, 49612800, 396902400, 3175219200, 25401753600, 196083712000] max shapes per fixed label and input 42354081792000
+k 1 degrees [55115776, 13838336, 74240, 2910208, 11640832, 46563328, 186253312, 668991488] max shapes per fixed label and input 144502161408
+four-mark window, normalized measurements 900
+per pair excess [59, 50, 39, 30, 21, 10] distinct five-sets per pair >= 14 outside single pair table >= 4
+P<=213 edge counts before incident-edge check [(56, 10, (9,)), (56, 10, (3, 7))] after: none, P>=214

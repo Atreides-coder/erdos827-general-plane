@@ -1,0 +1,26 @@
+marked sets upper, position lower, separation lower under contradiction hypotheses 23 3492 15
+max inactive, min active, min usable 35 43 37
+polynomial identity: all three differences, determinant terms 24
+same labelled BAD table, shapes, convexity patterns 1 16 16
+control size, five-sets, orthocentric incidences 13 1287 0
+control size, five-sets, orthocentric incidences 6 6 6
+shared hits collapsing the other root, bases 112 25
+other root by base and chord [('coincident/collinear', 64), ('good', 10), ('least good', 34), ('tangent', 2)]
+all-bad control, active bases, usable bases 25 25
+control size, five-sets, orthocentric incidences 8 56 0
+shared hits collapsing the other root, bases 112 26
+other root by base and chord [('cocircular', 8), ('coincident/collinear', 90), ('good', 20), ('least good', 28), ('tangent', 2)]
+all-bad control, active bases, usable bases 26 26
+control size, five-sets, orthocentric incidences 8 56 0
+shared hits collapsing the other root, bases 88 27
+other root by base and chord [('coincident/collinear', 64), ('good', 76), ('least good', 28)]
+all-bad control, active bases, usable bases 27 27
+control size, five-sets, orthocentric incidences 8 56 0
+shared hits collapsing the other root, bases 88 26
+other root by base and chord [('coincident/collinear', 66), ('good', 66), ('least good', 44), ('tangent', 8)]
+all-bad control, active bases, usable bases 26 26
+control size, five-sets, orthocentric incidences 8 56 0
+control size, five-sets, orthocentric incidences 5 1 0
+control size, five-sets, orthocentric incidences 5 1 0
+missing pairs per five-set [(0, 1393), (1, 5), (2, 121)]
+orthocenter rotation controls 8

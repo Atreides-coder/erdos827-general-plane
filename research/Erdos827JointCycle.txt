@@ -1,0 +1,5 @@
+5-set counts: [('cceeu', 2), ('cceuv', 4), ('ccevx', 8), ('ceuvx', 8), ('ceuxx', 8), ('cuvxx', 4)]
+4-set counts and costs: [(('cceu', 4), 4), (('ccev', 8), 4), (('ccuv', 2), 2), (('ceuv', 8), 4), (('ceux', 8), 16), (('cexx', 6), 4), (('cuvx', 8), 8), (('cvxx', 8), 4), (('uvxx', 8), 1)]
+additional faces 10 omissions 1 feasible False
+additional faces 11 omissions 0 feasible False
+CacheInfo(hits=1085, misses=5270, maxsize=None, currsize=5270)

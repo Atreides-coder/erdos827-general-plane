@@ -1,0 +1,49 @@
+two central triples 8 11 17 squares [ 938207, 699839 ] triangle tests 80
+all-marked opposite another triangle 4 24 structural exclusions 12
+graphs with at most two independent triples 19679 triangle-free by intersection { '0': 340, '2': 180 }
+unique triangle 012 135 independent triples checked 234
+roots 526 old 210 nonold 312
+0 status 0 284
+0 status 6 4
+1 status 0 284
+1 status 6 8
+2 status 0 284
+3 status 0 284
+3 status 4 12
+0 012 4306 left 0 removed 109
+4 012 2643 left 0 removed 227
+5 012 4326 left 0 removed 333
+8 012 4036 left 0 removed 442
+10 012 3642 left 0 removed 528
+11 012 4236 left 0 removed 634
+16 012 3046 left 0 removed 745
+18 012 4650 left 0 removed 833
+22 012 4652 left 0 removed 921
+27 012 4056 left 0 removed 1029
+31 012 4256 left 0 removed 1137
+32 024 0631 left 0 removed 1254
+33 024 3106 left 0 removed 1359
+37 024 1630 left 0 removed 1444
+49 024 2136 left 0 removed 1550
+54 024 3146 left 0 removed 1628
+59 024 2156 left 0 removed 1711
+comparisons 4250 remaining 0
+Second check: maximal representatives, new slopes and specialization
+3 012 5316 left 0 removed 109
+6 012 2653 left 0 removed 227
+7 012 5326 left 0 removed 333
+13 012 5136 left 0 removed 442
+14 012 3652 left 0 removed 528
+15 012 5236 left 0 removed 634
+21 012 5146 left 0 removed 742
+23 012 5246 left 0 removed 850
+25 012 3156 left 0 removed 961
+28 012 5641 left 0 removed 1049
+30 012 5642 left 0 removed 1137
+36 024 5306 left 0 removed 1215
+42 024 5216 left 0 removed 1298
+53 024 5236 left 0 removed 1404
+57 024 4653 left 0 removed 1521
+58 024 5346 left 0 removed 1626
+63 024 5643 left 0 removed 1711
+comparisons 4250 remaining 0

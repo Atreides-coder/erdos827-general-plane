@@ -1,0 +1,3 @@
+max windows, 0..5 marked edges: [0, 4, 8, 12, 14, 17] min forest size, 7 edges: 4
+O cap: 4 with O or N at most 19 without O or N need m >= 7
+parallel-C leading terms and chord discriminant: exact polynomial checks OK

@@ -1,0 +1,286 @@
+[SixPairs]
+matched Erdos827SixPairs.txt
+d51beeb9d227df7102f85eba98006c3966dd78e4bbaba3abe92df52cd603ab46  Erdos827SixPairs.txt
+m=0 labelled=661485 orbits=973 kept=969 rows=8834
+222222+0 orbits=800 rows=7283
+3222+0 orbits=169 rows=1551
+m=1 labelled=1124280 orbits=1602 kept=1526 rows=5606
+22222+0 orbits=1283 rows=4808
+3222+1 orbits=243 rows=798
+[SixMirror]
+matched Erdos827SixMirror.txt
+77703695f6c36c87b0d2de01fae05b169ae44ea7c090572eb67a17e2fb5a776f  Erdos827SixMirror.txt
+0 eligible pairs: 0 orbits
+1 eligible pairs: 0 orbits
+2 eligible pairs: 235 orbits
+3 eligible pairs: 784 orbits
+4 eligible pairs: 507 orbits
+total exterior pairs=4850 distinct rows=4739
+[SixRemaining]
+matched Erdos827SixRemaining.txt
+dcd9d58f2ac734699bc02ed47d2a0300ced8a27ae8e0d1a2c85539561c181369  Erdos827SixRemaining.txt
+373997,588646 150378,479946 312788,928095 484152,936198 
+492 groups
+0GGW_z.GGZ_w. 8
+0GGWz.GGZw. 8
+0OK 35320
+1G?. 8
+1GG. 24
+1OK 22392
+[SixMirrorRemaining]
+matched Erdos827SixMirrorRemaining.txt
+390cf8ed867d71b7adac013bed6c72da30e58c1cc64de571b3910d06976425c1  Erdos827SixMirrorRemaining.txt
+373997,588646 150378,479946 312788,928095 484152,936198 
+24 groups
+10G.GGw_z.GGz_w. 6
+11G.GGw_z.GGz_w. 2
+1G?. 2
+1GG. 4
+1GGW_z.GGZ_w. 12
+1GGWz.GGZw. 12
+1GGw_z.GGz_w. 12
+1OK 9428
+[SixRank]
+ordinary 12
+mirror 25
+orbits 2495 with unresolved seeds 25
+open 0
+[SevenGlue]
+bad 0 390
+bad 1 51480
+m7 0 1 exhaustive calls=20227 attempts=28968
+ Exhaustive 7=30 
+m7 1 1 exhaustive calls=760236 attempts=1148560
+ Exhaustive 543=144 632=144 
+[EightGlue]
+m=3 15 51 195  hit nodes 16 attempts 21
+m=4 15 51 60 197  hit nodes 239 attempts 294
+m=4 15 51 85 172  hit nodes 7655 attempts 30639
+m=4 15 51 92 180  hit nodes 4508 attempts 18232
+[FanoExtension]
+bad 0 390
+bad 1 51480
+k=0 sets solutions_or_first_hit=0
+k=1 sets 15 solutions_or_first_hit=0
+k=2 sets 15 51 solutions_or_first_hit=0
+k=2 sets 15 113 solutions_or_first_hit=0
+k=3 sets 15 51 85 solutions_or_first_hit=0
+k=3 sets 15 51 195 solutions_or_first_hit=1
+k=3 sets 15 51 197 solutions_or_first_hit=0
+k=4 sets 15 51 85 105 solutions_or_first_hit=0
+k=4 sets 15 51 85 153 solutions_or_first_hit=0
+k=4 sets 15 51 85 169 solutions_or_first_hit=0
+k=5 sets 15 51 85 105 153 solutions_or_first_hit=0
+k=5 sets 15 51 85 153 225 solutions_or_first_hit=1728
+No six disjoint six-line blocks. No five avoiding the star.
+[FanoPacking]
+bad 0 390
+bad 1 51480
+k=5 overlap=4 L=7 25 42 76 112 tables 0
+k=5 overlap=2 L=7 25 44 74 112 tables 36
+k=5 overlap=1 L=7 26 41 81 100 tables 36
+k=5 overlap=1 L=7 26 44 73 112 tables 108
+k=5 overlap=0 L=11 21 44 70 112 tables 72
+k=6 overlap=6 L=7 25 42 52 76 82 hit 0
+k=6 overlap=2 L=7 25 44 50 74 84 hit 0
+k=6 overlap=3 L=7 25 44 50 74 97 hit 0
+k=6 overlap=1 L=7 26 44 49 73 84 hit 0
+k=6 overlap=0 L=11 21 44 50 70 88 hit 0
+k=6 overlap=0 L=11 22 44 49 69 88 hit 0
+k=7 overlap=7 L=7 25 42 52 76 82 97 hit 1
+k=7 overlap=3 L=7 25 44 50 74 84 97 hit 1
+k=7 overlap=1 L=7 26 44 49 73 84 98 hit 1
+k=7 overlap=0 L=11 22 44 49 69 88 98 hit 1
+first 7 25 44 74 112 orbits 103 tested 699840 surviving orbits 3 surviving table pairs 1184
+first 7 26 41 81 100 orbits 99 tested 620784 surviving orbits 3 surviving table pairs 2176
+first 7 26 44 73 112 orbits 66 tested 1333584 surviving orbits 2 surviving table pairs 4224
+first 11 21 44 70 112 orbits 187 tested 2423520 surviving orbits 5 surviving table pairs 5248
+all 455 tested 5077728 after projection 314352 after closure 311670 after propagation 12832 surviving orbits 13 distinct centers 0
+[distinct]
+bad 0 390
+bad 1 51480
+k=5 overlap=4 L=7 25 42 76 112 tables 0
+k=5 overlap=2 L=7 25 44 74 112 tables 36
+k=5 overlap=1 L=7 26 41 81 100 tables 36
+k=5 overlap=1 L=7 26 44 73 112 tables 108
+k=5 overlap=0 L=11 21 44 70 112 tables 72
+k=6 overlap=6 L=7 25 42 52 76 82 hit 0
+k=6 overlap=2 L=7 25 44 50 74 84 hit 0
+k=6 overlap=3 L=7 25 44 50 74 97 hit 0
+k=6 overlap=1 L=7 26 44 49 73 84 hit 0
+k=6 overlap=0 L=11 21 44 50 70 88 hit 0
+k=6 overlap=0 L=11 22 44 49 69 88 hit 0
+k=7 overlap=7 L=7 25 42 52 76 82 97 hit 1
+k=7 overlap=3 L=7 25 44 50 74 84 97 hit 1
+k=7 overlap=1 L=7 26 44 49 73 84 98 hit 1
+k=7 overlap=0 L=11 22 44 49 69 88 98 hit 1
+first 7 25 44 74 112 supports 176 tested 1067904 surviving orbits 0 surviving table pairs 0
+first 7 26 41 81 100 supports 168 tested 956448 surviving orbits 0 surviving table pairs 0
+first 7 26 44 73 112 supports 171 tested 3090960 surviving orbits 0 surviving table pairs 0
+first 11 21 44 70 112 supports 161 tested 1879200 surviving orbits 0 surviving table pairs 0
+all 676 tested 6994512 after projection 380844 after closure 376353 after propagation 0 surviving orbits 0 distinct centers 0
+[OneMarkNine]
+bad 0 390
+bad 1 51480
+k 3 count 1011
+k 4 count 1254
+k 5 count 450
+k 6 count 66
+k 7 count 6
+0 supports=182 packs=1401 remain=0 pairs=383 tests=1336 possible=64
+1 supports=181 packs=819 remain=0 pairs=283 tests=909 possible=61
+2 supports=184 packs=1904 remain=0 pairs=440 tests=1588 possible=92
+3 supports=184 packs=1763 remain=0 pairs=445 tests=1638 possible=82
+4 supports=176 packs=839 remain=0 pairs=291 tests=1039 possible=63
+5 supports=181 packs=530 remain=0 pairs=224 tests=729 possible=41
+6 supports=195 packs=2844 remain=0 pairs=874 tests=3342 possible=256
+7 supports=198 packs=2518 remain=0 pairs=808 tests=3162 possible=213
+8 supports=197 packs=2676 remain=0 pairs=828 tests=3173 possible=225
+9 supports=203 packs=7296 remain=0 pairs=1265 tests=4805 possible=365
+10 supports=188 packs=1621 remain=0 pairs=651 tests=2311 possible=181
+11 supports=191 packs=1316 remain=0 pairs=565 tests=1959 possible=136
+12 supports=186 packs=1010 remain=0 pairs=461 tests=1540 possible=115
+13 supports=194 packs=3872 remain=0 pairs=861 tests=2933 possible=257
+total 30409 remain 0, visited 11396505, budget stops retained 78
+[SparseAG]
+holes, double, nodes, survivors [ 10, 17 ] [] 168922 0
+holes, double, nodes, survivors [ 10, 17 ] [ 3, 24 ] 55345 0
+holes, double, nodes, survivors [ 10, 17 ] [ 12, 18 ] 39183 0
+holes, double, nodes, survivors [ 10, 12, 17 ] [] 16281 1
+holes, double, nodes, survivors [ 10, 12, 18 ] [] 15752 1
+holes, double, nodes, survivors [ 10, 12, 24 ] [] 15607 4
+holes, double, nodes, survivors [ 10, 18, 24 ] [] 13905 2
+template 1 0 15 7 11 10 9 6 14 1 2 12 4 8
+template 2 0 14 6 10 9 11 5 13 3 1 2 4 8
+template 3 inconsistent
+template 4 inconsistent
+template 5 0 6 10 14 13 15 9 5 3 1 2 4 8
+template 6 inconsistent
+template 7 0 11 12 3 9 13 6 1 10 14 2 4 8
+template 8 inconsistent
+[AffineSeven]
+bad 0 390
+bad 1 51480
+72 2892564 40295
+11 52 12 4654
+13 50 10 77
+14 49 9 124
+19 44 20 119
+21 42 18 7033
+22 41 17 6028
+25 38 33 4877
+26 37 34 841
+28 35 36 265
+degree 0 20537
+degree 1 15888
+degree 2 3494
+degree 3 363
+degree 4 12
+degree 5 1
+degree 6 0
+degree 7 0
+degree 8 0
+degree 9 0
+[DoubleSeven]
+matched Erdos827DoubleSeven.txt
+3eeb018d293cd58d31594211355b9bbc1420137e09d9767d610407227d460e87  Erdos827DoubleSeven.txt
+bad 0 390
+bad 1 51480
+16 69056 4378
+supports 347
+50 0 3048331 8687339 741
+100 2 9229291 21712139 1653
+150 92 14768558 33726747 3742
+200 56 21283393 47243715 6427
+250 568 35977283 72111326 10089
+300 10 41853555 85019020 11786
+total 45808312 95776765 14277 reps 4080
+max 0 298
+max 1 1343
+max 2 1533
+max 3 1052
+max 4 152
+max 5 0
+max 6 0
+[DoubleFour]
+matched Erdos827DoubleFour.txt
+ff6ac5285fa288bc07977e96eea3f851eb19c78683deb457ae21d089aea4d2f2  Erdos827DoubleFour.txt
+bad 0 390
+bad 1 51480
+16 69056 4378
+supports 610
+50 137 32300575 63995911 16622
+100 127 68004447 139812885 27975
+150 203 116579181 227825887 46720
+200 49 154985221 299326133 59796
+250 113 213452103 412433061 74414
+300 1154 325080685 631712070 93580
+350 80 371659296 725962964 107070
+400 527 426099439 829809219 118794
+450 802 478833961 934182261 127922
+500 888 620188018 1224232901 148711
+550 37 806683550 1574696761 175644
+600 316 841616447 1648848314 186672
+total 844863564 1656731705 188836
+[DoubleNine]
+PARTIAL only; deliberately stopped to check dependencies of shorter proof
+1400 pairs 1947 residual 0
+1600 pairs 3424 residual 0
+[direct]
+0+3 188620 -> 0
+0+4 574890 -> 0
+0+5 519560 -> 0
+0+6 124710 -> 0
+1+1 55287 -> 0
+1+2 589397 -> 0
+1+3 1456206 -> 0
+1+4 1200032 -> 0
+1+5 210705 -> 0
+h=0 200116 76591
+h=1 571891 626307
+h=2 511063 1437672
+h=3 124710 1160352
+h=4 0 210705
+total 3283730 0 of 4919407 4312
+[chord0]
+373997,588646 150378,479946 312788,928095 484152,936198 
+m0: 70020 full 4
+m1: 46524 full 0
+m2: 1546 full 6
+stored 9716
+moving-center exclusions 76
+[chord1]
+373997,588646 150378,479946 312788,928095 484152,936198 
+m0: 70020 full 4
+m1: 46524 full 0
+m2: 1546 full 6
+stored 9658
+moving-center exclusions 76
+[OrdinaryChord]
+matched Erdos827OrdinaryChord.txt
+pairs [156, 217, 217, 150, 143, 143, 150, 150, 143, 143, 145, 145]
+((7, 9), (7, 10), (11, 5)) 24 0
+((7, 9), (7, 10), (11, 12)) 12 0
+((7, 9), (7, 10), (13, 3)) 24 0
+((7, 9), (7, 10), (13, 6)) 24 0
+((7, 9), (7, 10), (13, 10)) 24 0
+((7, 9), (11, 5), (13, 3)) 4 0
+((7, 9), (11, 5), (13, 6)) 24 0
+((7, 9), (11, 5), (14, 3)) 12 0
+((7, 9), (11, 5), (14, 5)) 24 0
+((7, 9), (11, 6), (13, 6)) 12 0
+((7, 9), (11, 6), (13, 10)) 24 0
+((7, 9), (11, 12), (14, 5)) 8 0
+((7, 9), (7, 9), (11, 5), (11, 5)) 12 84 84 0
+((7, 9), (7, 9), (11, 6), (11, 6)) 12 0 0 0
+((7, 9), (7, 9), (11, 12), (11, 12)) 24 0 36 0
+((7, 9), (7, 9), (14, 9), (14, 9)) 6 36 36 0
+[SingleTarget]
+matched Erdos827SingleTarget.txt
+starts 684 rank-pass 666 distinct completions 447
+marks 0 tables 1
+marks 1 tables 432
+marks 3 tables 2
+marks 4 tables 12
+common 7=42 7=76 97=98 97=98 13=97 42=76 forced marks 53 86
+common 7=42 7=76 97=100 11=97 97=100 42=76 forced marks 54 83

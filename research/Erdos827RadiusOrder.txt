@@ -1,0 +1,9 @@
+exact controls (clauses, right angles, all equal four-sets) [(78, 0, 1), (111, 2, 0), (147265, 1, 0), (12328, 8, 0), (14771, 6, 0), (11282, 0, 0), (11282, 4, 0)]
+planar controls (subsets, K4, multiple minima levels, max kept) [(1, 1, 0, 4), (1, 0, 0, 1), (163, 0, 53, 3), (163, 0, 2, 6), (163, 0, 22, 2), (163, 0, 24, 2), (163, 0, 10, 3)]
+abstract full-support comparisons 1755 window multiplicities [(1, 884), (2, 364), (3, 26), (5, 13)]
+minimum cut by smaller side [0, 4, 8, 11, 14, 14, 16, 18, 20, 20, 20, 22] sum lower bound 40
+minimum cut by smaller side [0, 12, 22, 30, 36, 41, 46, 48, 50, 54, 55, 56] sum lower bound 114
+dispersed control: 132 changes, all 1287 bad, 187 marked, min incident color difference 5, direction pivots 65+12
+independently verified [(('colors', 'rup'), 99), (('extra', 'rup'), 4), (('points', 'model'), 14), (('points', 'rup'), 118)] RUP steps [('colors', 41510), ('extra', 4150), ('points', 269602)]
+forbidden 7-sets 1534 maximum exceptions per 9-set / fixed 4 with 6 candidates 8 6
+formal log controls: strict leaders, Ptolemy + same-leader interlacing, violating global gap order 14 14 14

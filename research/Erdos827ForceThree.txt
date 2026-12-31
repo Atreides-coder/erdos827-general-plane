@@ -1,0 +1,56 @@
+2 faces, 2 supports
+3 faces, 8 supports
+4 faces, 36 supports
+5 faces, 194 supports
+  equality 035 136 237 467 567 1 8
+  equality 035 135 237 467 567 2 6
+  equality 023 123 246 356 456 3 4
+  equality 026 123 124 356 456 2 6
+  equality 056 124 135 236 456 1 8
+  equality 034 124 135 236 456 0 10
+n,u,s,r,t 11 7 5 2 4
+n,u,s,r,t 11 7 6 0 5
+n,u,s,r,t 11 8 1 7 3
+n,u,s,r,t 11 8 2 5 4
+n,u,s,r,t 11 8 3 3 5
+n,u,s,r,t 11 8 4 1 6
+n,u,s,r,t 11 9 0 6 5
+n,u,s,r,t 11 9 1 4 6
+n,u,s,r,t 11 9 2 2 7
+n,u,s,r,t 11 9 3 0 8
+n,u,s,r,t 11 10 0 3 8
+n,u,s,r,t 11 10 1 1 9
+n,u,s,r,t 11 11 0 0 11
+n,u,s,r,t 12 8 4 4 4
+n,u,s,r,t 12 8 5 2 5
+n,u,s,r,t 12 8 6 0 6
+n,u,s,r,t 12 9 0 9 3
+n,u,s,r,t 12 9 1 7 4
+n,u,s,r,t 12 9 2 5 5
+n,u,s,r,t 12 9 3 3 6
+n,u,s,r,t 12 9 4 1 7
+n,u,s,r,t 12 10 0 6 6
+n,u,s,r,t 12 10 1 4 7
+n,u,s,r,t 12 10 2 2 8
+n,u,s,r,t 12 10 3 0 9
+n,u,s,r,t 12 11 0 3 9
+n,u,s,r,t 12 11 1 1 10
+n,u,s,r,t 12 12 0 0 12
+n,u,s,r,t 13 8 7 1 5
+n,u,s,r,t 13 9 3 6 4
+n,u,s,r,t 13 9 4 4 5
+n,u,s,r,t 13 9 5 2 6
+n,u,s,r,t 13 9 6 0 7
+n,u,s,r,t 13 10 0 9 4
+n,u,s,r,t 13 10 1 7 5
+n,u,s,r,t 13 10 2 5 6
+n,u,s,r,t 13 10 3 3 7
+n,u,s,r,t 13 10 4 1 8
+n,u,s,r,t 13 11 0 6 7
+n,u,s,r,t 13 11 1 4 8
+n,u,s,r,t 13 11 2 2 9
+n,u,s,r,t 13 11 3 0 10
+n,u,s,r,t 13 12 0 3 10
+n,u,s,r,t 13 12 1 1 11
+n,u,s,r,t 13 13 0 0 13
+Class counts [(54, 2), (46, 7), (38, 12)]

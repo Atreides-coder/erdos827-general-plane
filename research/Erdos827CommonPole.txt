@@ -1,0 +1,23 @@
+n 11 one pencil, external or old 342 390 blocks [ 6, 36, 90, 133 ]
+  on baseline 0 partitions 27 max at 4+4+3 upper 356
+  on baseline 1 partitions 23 max at 4+3+3 upper 335
+  on baseline 2 partitions 18 max at 4+4+1 upper 336
+  windows 462 outside any pencil >= 72 outside any triple >= 106 sign changes for second pole >= 120
+n 12 one pencil, external or old 504 572 blocks [ 6, 48, 126, 200 ]
+  on baseline 0 partitions 34 max at 4+4+4 upper 600
+  on baseline 1 partitions 27 max at 4+4+3 upper 553
+  on baseline 2 partitions 23 max at 4+3+3 upper 536
+  windows 792 outside any pencil >= 220 outside any triple >= 192 sign changes for second pole >= 288
+n 13 one pencil, external or old 639 819 blocks [ 9, 57, 144, 225 ]
+  on baseline 0 partitions 39 max at 4+4+4+1 upper 684
+  on baseline 1 partitions 34 max at 4+4+4 upper 708
+  on baseline 2 partitions 27 max at 4+4+3 upper 695
+  windows 1287 outside any pencil >= 468 outside any triple >= 579 sign changes for second pole >= 648
+  windows 825 outside any pencil >= 6 outside any triple >= 117 sign changes for second pole >= 186
+  windows 1246 outside any pencil >= 427 outside any triple >= 538 sign changes for second pole >= 607
+orthocentric four: original and two poles pass, control pole fails; inversion identities checked
+windows 462 records outside ranks 0,1,2 >= [ 66, 57, 11 ] disjoint bases >= 11
+windows 825 records outside ranks 0,1,2 >= [ 92, 81, 21 ] disjoint bases >= 21
+windows 1246 records outside ranks 0,1,2 >= [ 139, 128, 48 ] disjoint bases >= 46
+windows 1287 records outside ranks 0,1,2 >= [ 143, 132, 52 ] disjoint bases >= 47
+independent triple control: 220 nondegenerate triples, 495 noncyclic quadruples; recovered pole (0,0)

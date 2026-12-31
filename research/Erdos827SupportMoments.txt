@@ -1,0 +1,4 @@
+M(1)..M(26): [0, 1, 3, 6, 10, 15, 21, 24, 30, 37, 45, 54, 58, 66, 75, 84, 94, 102, 111, 121, 132, 141, 153, 166, 180, 195]
+pruned by remaining capacity or moment: 184166 153198
+stops checked after pruning: 13746
+surviving stops with cost at most 188 : 0

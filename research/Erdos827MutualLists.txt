@@ -1,0 +1,15 @@
+{ N: 11, seen: 156, used: 96, bound: 12.2, witness: 'P2+P3+P3+C3' }
+{ N: 12, seen: 232, used: 162, bound: 3, witness: 'C4+C4+C4' }
+d,t,M,q,upper,target 0 1 30 198 8172 8712
+d,t,M,q,upper,target 1 2 30 205 8340 8712
+d,t,M,q,upper,target 2 3 24 219 7992 8712
+d,t,M,q,upper,target 3 4 16 240 7584 8712
+d,t,M,q,upper,target 4 5 18 268 8484 8712
+weighted survival checks 88
+upper bounds on twice the total, r=1..13 [
+  2508, 2455, 2402,
+  2349, 2296, 2243,
+  2190, 2137, 2084,
+  2031, 1978, 1925,
+  1872
+] target 2574

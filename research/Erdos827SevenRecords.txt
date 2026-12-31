@@ -1,0 +1,8 @@
+labelled cores: [1260, 1260, 2520, 630, 420]
+partners: 5 minimum additional records: 1
+partners: 6 minimum additional records: 3
+012 013 024 356 456 cost <= 110
+012 013 045 236 456 cost <= 38
+012 013 045 246 356 cost <= 140
+012 013 234 256 456 cost <= 20
+012 034 056 135 246 cost <= 140

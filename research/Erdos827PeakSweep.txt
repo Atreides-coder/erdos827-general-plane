@@ -1,0 +1,6 @@
+Independent states, <=6 ordinary crossings: 442442, no terminal word.
+ordinary=0 triples incl. cut=26 nodes=1 representatives=0
+ordinary=3 triples incl. cut=25 nodes=8608 representatives=0
+ordinary=6 triples incl. cut=24 nodes=1316402 representatives=0
+ordinary=9 triples incl. cut=23 nodes=69219389 representatives=96
+All 96 leaves: missing pairs form a 9-cycle plus four isolated points.

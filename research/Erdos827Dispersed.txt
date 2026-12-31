@@ -1,0 +1,24 @@
+degree lists, retained, minimum star count: 27132 2037 15
+abstract table: bad windows, marked four-sets, unmarked windows: 1287 315 432
+maximum one-color coverage in seven-sets: [(0, 140), (2, 672), (3, 64), (4, 840)]
+unmarked windows by color: [(0, 64), (1, 64), (2, 64), (3, 64), (4, 64), (5, 64), (6, 48)]
+single2 941 17143 CNF
+single3 958 16797 CNF
+single4 976 17197 CNF
+sixteen 1119 19956 CNF
+leaves0 1147 19204 CNF
+leaves0123 1102 19103 CNF
+leaves0126 1102 19150 CNF
+leaves0123-0124 1072 19101 CNF
+leaves0123-0126 1072 19124 CNF
+leaves0126-0136 1072 19172 CNF
+leaves0: verified 50046 RUP clauses
+leaves0123-0124: verified 1310 RUP clauses
+leaves0123-0126: verified 1064 RUP clauses
+leaves0123: verified 13040 RUP clauses
+leaves0126-0136: verified 845 RUP clauses
+leaves0126: verified 8068 RUP clauses
+single2: verified 3146 RUP clauses
+single3: verified 2338 RUP clauses
+single4: verified 2114 RUP clauses
+sixteen: verified 24001 RUP clauses

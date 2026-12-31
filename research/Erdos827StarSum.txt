@@ -1,0 +1,8 @@
+444 l 12 max B 376 max B+C 570
+445 l 12 max B 376 max B+C 570
+446 l 13 max B 375 max B+C 569
+466 l 15 max B 375 max B+C 570
+4444 l 15 max B 375 max B+C 570
+4444 l 16 max B 376 max B+C 572
+C=193 and C=194 deletion contradictions verified.
+All scalar checks passed. Incidence and matching arguments are in the note.

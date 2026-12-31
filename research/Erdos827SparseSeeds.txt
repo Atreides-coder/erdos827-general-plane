@@ -1,0 +1,7 @@
+type hits nodes leaves survivors
+O 1 1 0 0
+O 2 660 0 0
+O 3 402326 288 0
+H 1 178 0 0
+H 2 8325 0 0
+H 3 2010981 43328 0

@@ -1,0 +1,12 @@
+nonrepeating labels and all three internal triangles covered: [((12, 18), 12), ((3, 12), 4), ((3, 13), 12), ((0, 20), 12), ((0, 18), 12), ((0, 14), 6)]
+type 0 (12, 18) irreducible at seed, degree (0, 1)
+type 1 (3, 12) irreducible at seed, degree (3, 3)
+type 2 (3, 13) irreducible at seed, degree (0, 3)
+type 3 (0, 20) irreducible at seed, degree (0, 1)
+type 4 (0, 18) irreducible at seed, degree (0, 1)
+type 5 (0, 14) irreducible at seed, degree (0, 1)
+opposite-window labels [('common', 63), ('two', 75), ('use', 1851)]
+residual degrees [(0, 68), (1, 265), (2, 663), (3, 392), (4, 361), (5, 6), (6, 96)]
+exceptional tests [('forbidden', 11), ('joint', 1)]
+six-anchor capacities [(0, 4744), (1, 5), (2, 12), (3, 43), (4, 1)] checked
+all irreducible base orbits and labels covered

@@ -1,0 +1,68 @@
+orbit 012034 013024 014023 5
+orbit 012034 013024 014123 60
+orbit 012034 013124 014234 60
+orbit 012034 013124 024134 20
+0 2 198 (2, 2, 0, 4, 4, 6, 6)
+0 1 5520 (4, 0, 0, 16, 16, 16, 16)
+0 0 47260 (0, 0, 0, 40, 40, 40, 40)
+principal 0 928 (0, 0, 0, 14, 14, 14, 14) 1
+1000003 502908
+1000039 336538
+1 2 1051 (2, 2, 0, 6, 6, 6, 6)
+1 1 21753 (4, 0, 0, 20, 20, 16, 16)
+1 0 167361 (0, 0, 0, 48, 48, 40, 40)
+principal 1 40743 (0, 0, 0, 30, 30, 26, 26) 1
+1000003 80013
+1000039 279992
+2 2 2707 (4, 4, 0, 10, 10, 4, 4)
+2 1 113881 (8, 0, 0, 28, 28, 24, 24)
+2 0 1470359 (0, 0, 0, 80, 80, 72, 72)
+principal 2 136236 (0, 0, 0, 48, 48, 40, 40) 1
+1000003 283867
+1000039 512445
+3 2 2388 (4, 4, 0, 10, 10, 4, 4)
+3 1 113922 (8, 0, 0, 28, 28, 24, 24)
+3 0 1711941 (0, 0, 0, 80, 80, 72, 72)
+principal 3 792 (0, 0, 0, 14, 14, 6, 6) 2
+1000003 834692
+1000039 616587
+prime, type, base parameters, fifth point 1000003 0 (7, 13, 18, 989679) (918685, 351994)
+sizes 789 8 290 []
+vertices, edges, maximum degree, triangles 282 39 2 4
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000003 1 (7, 13, 18, 101705) (279395, 569264)
+sizes 833 8 334 []
+vertices, edges, maximum degree, triangles 326 39 2 1
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000003 2 (7, 13, 18, 645971) (129719, 759790)
+sizes 855 8 356 []
+vertices, edges, maximum degree, triangles 348 39 2 0
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000003 3 (7, 13, 19, 328110) (816050, 119772)
+sizes 857 8 358 []
+vertices, edges, maximum degree, triangles 350 39 3 0
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000003 3 (7, 13, 19, 328110) (383286, 556283)
+sizes 857 8 358 []
+vertices, edges, maximum degree, triangles 350 39 3 0
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000039 0 (29, 53, 83, 26841) (296981, 848916)
+sizes 789 8 290 []
+vertices, edges, maximum degree, triangles 282 39 2 4
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000039 1 (29, 53, 86, 180001) (739545, 178053)
+sizes 833 8 334 []
+vertices, edges, maximum degree, triangles 326 39 2 1
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000039 2 (29, 53, 86, 89509) (422963, 365872)
+sizes 855 8 356 []
+vertices, edges, maximum degree, triangles 348 39 2 0
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000039 3 (29, 53, 83, 287479) (615067, 647002)
+sizes 857 8 358 []
+vertices, edges, maximum degree, triangles 350 39 3 0
+triangles surviving all windows 0
+prime, type, base parameters, fifth point 1000039 3 (29, 53, 83, 287479) (583319, 32397)
+sizes 857 8 358 []
+vertices, edges, maximum degree, triangles 350 39 3 0
+triangles surviving all windows 0

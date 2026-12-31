@@ -1,0 +1,18 @@
+{ '4-4': 1248, '2-2': 19296, '5-5': 48, '3-3': 144 } []
+Irreducible, ascending coefficients 1 [ 389, 829, 424, 1081, 583, 153 ]
+Split specialization 1 L= 535
+Irreducible, ascending coefficients 2 [
+  844, 144, 518,
+  934,  22, 829,
+  751
+]
+Split specialization 2 L= 117
+Five labels, irreducible, ascending coefficients 3 [ 887, 765, 379, 1003 ]
+Five labels, split specialization 3 L= 1085
+Five labels, irreducible, ascending coefficients 4 [ 572, 883, 167, 1044, 136, 492 ]
+Five labels, split specialization 4 L= 780
+Two zeros, nonexcluded pairs in 196: [ [ 0, 1, 0, 1 ], [ 1, 0, 1, 0 ], [ 2, 3, 2, 3 ], [ 3, 2, 3, 2 ] ]
+Mode 3: 8 sign patterns, all projections, fibers, forbidden locations and infinity passed.
+Mode 0: 32 sign patterns, all projections, fibers, forbidden locations and infinity passed.
+Mode 1: 16 sign patterns, all projections, fibers, forbidden locations and infinity passed.
+Mode 2: 16 sign patterns, all projections, fibers, forbidden locations and infinity passed.

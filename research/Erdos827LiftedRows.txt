@@ -1,0 +1,2 @@
+rational GP control, five-sets, good, bad: 1287 1278 9
+lifted positive-weight sign and identity checks: 10296

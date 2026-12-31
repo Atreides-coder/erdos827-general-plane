@@ -1,0 +1,24 @@
+W (0, 1, 2, 9, 10) e 2 center (Fraction(53, 170), Fraction(-64, 85))
+  (0, 1, 2, 9) factors 33 homogeneous degree 142 gcd degree incl infinity 142
+  (0, 1, 2, 10) factors 33 homogeneous degree 142 gcd degree incl infinity 28
+  (0, 1, 9, 10) factors 33 homogeneous degree 192 gcd degree incl infinity 19
+  (0, 2, 9, 10) factors 39 homogeneous degree 159 gcd degree incl infinity 7
+  (1, 2, 9, 10) factors 33 homogeneous degree 141 gcd degree incl infinity 1
+ affine content-free gcd 7*x + (-11) infinity multiplicity 0
+common homogeneous gcd degree 1
+W (0, 1, 2, 3, 4) e 0 center (Fraction(2, 5), Fraction(-3, 10))
+  (0, 1, 2, 3) factors 33 homogeneous degree 142 gcd degree incl infinity 142
+  (0, 1, 2, 4) factors 33 homogeneous degree 142 gcd degree incl infinity 36
+  (0, 1, 3, 4) factors 33 homogeneous degree 142 gcd degree incl infinity 14
+  (0, 2, 3, 4) factors 33 homogeneous degree 142 gcd degree incl infinity 6
+  (1, 2, 3, 4) factors 39 homogeneous degree 216 gcd degree incl infinity 2
+ affine content-free gcd 9*x^2 + (-24)*x + 16 infinity multiplicity 0
+common homogeneous gcd degree 2
+W (0, 1, 2, 3, 4) e 0 center (Fraction(3, 5), Fraction(-4, 5))
+  (0, 1, 2, 3) factors 33 homogeneous degree 142 gcd degree incl infinity 142
+  (0, 1, 2, 4) factors 33 homogeneous degree 142 gcd degree incl infinity 32
+  (0, 1, 3, 4) factors 33 homogeneous degree 142 gcd degree incl infinity 9
+  (0, 2, 3, 4) factors 33 homogeneous degree 142 gcd degree incl infinity 2
+  (1, 2, 3, 4) factors 39 homogeneous degree 216 gcd degree incl infinity 0
+ affine content-free gcd 1 infinity multiplicity 0
+common homogeneous gcd degree 0

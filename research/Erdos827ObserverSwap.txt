@@ -1,0 +1,5 @@
+faces, colors: 286 16
+4 point collision histogram: {0: 643, 1: 72}
+5 point collision histogram: {1: 675, 2: 443, 3: 118, 4: 46, 5: 5}
+different directions, comparisons, marked, rank mod 3: 78 4290 72 72
+selected distinct windows, shared-edge and one-vertex comparisons: 27 12 15

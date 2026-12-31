@@ -1,0 +1,8 @@
+size=5 tested=132
+size=6 tested=6564
+size=7 tested=70272
+size=8 tested=43776
+size=9 tested=4032
+size=10 tested=0
+size=11 tested=0
+minimum degree >=4: 0

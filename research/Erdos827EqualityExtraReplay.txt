@@ -1,0 +1,20 @@
+n 9 236089
+236089 rows 74631596 perm 4777 unique
+done 4777
+6 0 0 57
+6 1 0 1902
+6 2 0 61462
+6 2 1 756
+6 3 0 709
+9 0 0 7
+9 1 0 637
+9 2 0 6370
+9 2 1 26
+total 7040 step 360 max 108 hits 0
+total 62927 pass 62927 candidates 37850051 nodes 62927 569840 4673413 10526367 964833 2720 0 0 
+OK: no extension for either incidence profile
+total 62927 pass 62927 candidates 19342838 nodes 62927 386052 1661280 224424 4278 36 12 0 
+A=12 completions 12 degree-compatible 4 sides 480 two sides 0
+h=6 a=3 max columns 0:0 1:0 2:0 3:304 4:405 5:0 6:0
+total 7040 pass 5169 candidates 26525 nodes 5169 70 7 0 0 0 
+OK: A=12 and A=14 excluded

@@ -1,0 +1,18 @@
+label orbits 676 phase branches 1652
+665 1000000007 516185277 seeds 31 remaining 41
+665 1000000009 844062220 seeds 22 remaining 19
+665 10009 5604 seeds 7 remaining 12
+665 10037 7904 seeds 4 remaining 8
+665 10061 6793 seeds 1 remaining 7
+665 10061 4520 seeds 4 remaining 3
+665 10177 7267 seeds 3 remaining 0
+665 1000000007 pure, rank 79 {1: 192, 2: 240, 3: 160, 4: 60, 5: 12}
+665 1000000009 pure, rank 79 {1: 192, 2: 240, 3: 160, 4: 60, 5: 12}
+677 1000000007 877807898 seeds 40 remaining 32
+677 1000000009 755913868 seeds 13 remaining 19
+677 10061 7972 seeds 11 remaining 8
+677 10067 8998 seeds 5 remaining 3
+677 10069 3654 seeds 2 remaining 1
+677 10093 8777 seeds 1 remaining 0
+677 1000000007 pure, rank 79 {1: 192, 2: 240, 3: 160, 4: 60, 5: 12}
+677 1000000009 pure, rank 79 {1: 192, 2: 240, 3: 160, 4: 60, 5: 12}

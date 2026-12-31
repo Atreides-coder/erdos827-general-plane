@@ -1,0 +1,12 @@
+p 1000003 blocked shared-edge failures [(((1, 2), (3, 4)), 1), (((1, 3), (2, 4)), 4), (((1, 4), (2, 3)), 4)] surviving reflection pairs 4
+prime 1000003 alias counts [('one', 88), ('three blocked', 4), ('two H0123 antipode 1', 1), ('two H0123 antipode 2', 1), ('two H0124 antipode 1', 1), ('two H0124 antipode 2', 1)]
+p 1000033 label 7 unit factors available 52
+window 01457 comparisons 39 unit divisions 175 degree 835 max one 46 gcd degree 835
+window 02357 comparisons 45 unit divisions 213 degree 854 max one 46 gcd degree 9
+window 12457 comparisons 45 unit divisions 208 degree 1094 max one 56 gcd degree 0
+p 1000033 label 8 unit factors available 52
+window 02458 comparisons 45 unit divisions 207 degree 925 max one 50 gcd degree 925
+window 02468 comparisons 45 unit divisions 202 degree 1032 max one 48 gcd degree 76
+window 12458 comparisons 45 unit divisions 195 degree 1065 max one 54 gcd degree 0
+p 1000039 blocked shared-edge failures [(((1, 2), (3, 4)), 1), (((1, 3), (2, 4)), 4), (((1, 4), (2, 3)), 4)] surviving reflection pairs 4
+prime 1000039 alias counts [('one', 88), ('three blocked', 4), ('two H0123 antipode 1', 1), ('two H0123 antipode 2', 1), ('two H0124 antipode 1', 1), ('two H0124 antipode 2', 1)]

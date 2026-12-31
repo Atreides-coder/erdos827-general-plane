@@ -1,0 +1,32 @@
+Erdos827DoublePentad.py
+label orbits 676 phase branches 1652
+survivors Counter({(2, 4): 486, (1, 4): 228, (4, 4): 20, (1, 5): 2})
+verified residual basis 665
+verified residual basis 677
+4 0 40 []
+4 40 40 []
+4 80 40 []
+4 120 40 []
+4 160 40 []
+4 200 40 []
+4 240 40 []
+4 280 40 []
+4 320 40 []
+4 360 40 []
+4 400 40 []
+4 440 40 []
+4 480 40 []
+4 520 40 []
+4 560 40 []
+4 600 40 []
+4 640 40 []
+4 680 40 []
+4 720 14 []
+Verified 734 exclusions and two residual bases.
+
+Erdos827DoubleExtension.py
+label orbits 676 phase branches 1652
+665 1000000007 37 Counter({'local': 180, 'charts': 66, 'capacity': 30})
+677 1000000007 37 Counter({'local': 210, 'charts': 75, 'capacity': 21})
+665 1000000009 71 Counter({'local': 180, 'charts': 66, 'capacity': 30})
+677 1000000009 71 Counter({'local': 210, 'charts': 75, 'capacity': 21})

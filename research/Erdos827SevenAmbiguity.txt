@@ -1,0 +1,13 @@
+angle templates 31
+(t, S, mixed pairs among forced parallelograms): nodes
+(14, 14, 1) 8
+(14, 15, 1) 8
+(14, 15, 2) 4
+(15, 15, 1) 8
+(15, 15, 2) 4
+(rank, forced parallelograms, mixed pairs, possible single at 14, possible single at 15): nodes
+(2, 2, 1, 1, 1) 1
+(3, 3, 2, 1, 1) 6
+(3, 3, 3, 1, 0) 4
+(3, 4, 3, 1, 0) 12
+(3, 6, 3, 0, 0) 8

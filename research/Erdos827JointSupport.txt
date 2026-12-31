@@ -1,0 +1,10 @@
+candidate triple costs: 24, 21
+old type, choices for u and v, joint, passed: 1 12 12 1 0
+old type, choices for u and v, joint, passed: 1 12 354 0 0
+old type, choices for u and v, joint, passed: 2 0 0 1 0
+old type, choices for u and v, joint, passed: 2 0 157 0 0
+zero graph minima: [0, 0, 0, 1, 3, 5, 9, 13]
+support triples, partitions with triples, survivors: 3173 161648 0
+abstract mod 10 only, windows, missed, first-pair records, faces: 1287 0 556 192
+parity, unique five-point comparisons by support: 1 [(3, 20), (4, 25)]
+parity, unique five-point comparisons by support: 0 [(3, 20), (4, 25)]

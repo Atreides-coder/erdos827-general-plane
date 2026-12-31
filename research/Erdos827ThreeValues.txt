@@ -1,0 +1,7 @@
+D good, V nonzero, GP both. Extra e=(3,7) legal for both.
+Non-H alternatives incl. P for ac/ad, ac/bc, ac/bd, ad/bc, ad/bd, bc/bd:
+[1, 2, 1, 1, 1, 1]
+The second position for ac/bc is (14176, 14968)
+Diameter counts: [1, 1, 1, 1, 1, 1]
+H control: only abP=cdP. All six D entries agree at the antipode.
+All four e entries distinguish that antipode. GP checked separately.

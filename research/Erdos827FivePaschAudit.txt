@@ -1,0 +1,4 @@
+p 1000003 specialized classes and shared-edge counts Counter({((2, 3), 2): 72, ((4,), 0): 16, ((2, 2, 3), 3): 8, ((4,), 2): 2})
+types Counter({'M': 80, 'P': 16, 'L': 2}) including refinements Counter({'M': 80, 'P': 16, 'L': 2})
+p 1000039 specialized classes and shared-edge counts Counter({((2, 3), 2): 72, ((4,), 0): 16, ((2, 2, 3), 3): 8, ((4,), 2): 2})
+types Counter({'M': 80, 'P': 16, 'L': 2}) including refinements Counter({'M': 80, 'P': 16, 'L': 2})

@@ -1,0 +1,114 @@
+// Exact collision factors for a fixed pair of support curves.
+// The calling ring has two slope variables and a field of degree at most four.
+// A removed factor forces a point at infinity, repeated points, collinearity,
+// concyclicity, or a sixth point on the original hyperbola.
+proc ld(poly f) { return(f/leadcoef(f)); }
+proc unit(poly p) { return(p!=0 && deg(p)==0); }
+proc distinct(ideal I, poly f)
+{
+ int i;
+ for(i=1;i<=size(I);i++) { if(I[i]==f) { return(0); } }
+ return(1);
+}
+proc forbid(ideal bad, poly h)
+{
+ if(h==0) { return(bad); }
+ if(deg(h)>0) { bad[size(bad)+1]=ld(h); }
+ return(bad);
+}
+proc norm3(vector p,vector q)
+{
+ return((p[1]*q[3]-q[1]*p[3])^2+(p[2]*q[3]-q[2]*p[3])^2);
+}
+proc area3(vector p,vector q,vector r)
+{
+ return(p[1]*(q[2]*r[3]-q[3]*r[2])-p[2]*(q[1]*r[3]-q[3]*r[1])+p[3]*(q[1]*r[2]-q[2]*r[1]));
+}
+proc circ4(vector p,vector q,vector r,vector z)
+{
+ return(norm3(p,z)*q[3]*r[3]*area3(q,r,z)-norm3(q,z)*p[3]*r[3]*area3(p,r,z)+norm3(r,z)*p[3]*q[3]*area3(p,q,z));
+}
+proc fraction3(vector p,vector q,vector r)
+{
+ poly num=norm3(p,q)*norm3(q,r)*norm3(p,r);
+ poly den=(p[3]*q[3]*r[3]*area3(p,q,r))^2;
+ poly g=gcd(num,den);
+ return(list(num/g,den/g));
+}
+proc factors(poly h)
+{
+ ideal I=factorize(h,1);
+ ideal J;
+ int i;
+ for(i=1;i<=size(I);i++) { if(deg(I[i])>0) { J[size(J)+1]=ld(I[i]); } }
+ return(J);
+}
+proc is_bad(ideal bad,poly f)
+{
+ int j;
+ for(j=1;j<=size(bad);j++) { if(reduce(bad[j],ideal(f))==0) { return(1); } }
+ return(0);
+}
+proc collision_groups(list pts, ideal bad)
+{
+ int i,j,k,l,m,a,b,d,n; intvec I;
+ list groups,fw;
+ ideal fg,J;
+ poly e;
+ for(i=1;i<=3;i++)
+ { for(j=i+1;j<=4;j++)
+   { for(k=j+1;k<=5;k++)
+     { fw=list();
+       I=i,j,k,6,7;
+       for(l=1;l<=3;l++)
+       { for(m=l+1;m<=4;m++)
+         { for(n=m+1;n<=5;n++) { fw[size(fw)+1]=fraction3(pts[I[l]],pts[I[m]],pts[I[n]]); } }
+       }
+       fg=ideal(); d=1;
+       for(a=1;a<=9 && d==1;a++)
+       { for(b=a+1;b<=10;b++)
+         { e=fw[a][1]*fw[b][2]-fw[b][1]*fw[a][2];
+           if(e==0) { d=0; break; }
+           if(deg(e)>0) {
+             J=factors(e);
+             for(n=1;n<=size(J);n++) { if(distinct(fg,J[n]) && !is_bad(bad,J[n])) { fg[size(fg)+1]=J[n]; } }
+           }
+         }
+       }
+       if(d==1) { groups[size(groups)+1]=fg; }
+     }
+   }
+ }
+ return(groups);
+}
+proc runpair(list pts)
+{
+ int i,j,k,l; poly f;
+ ideal bad;
+ for(i=1;i<=7;i++) { bad=forbid(bad,pts[i][3]); }
+ for(i=1;i<=6;i++) { for(j=i+1;j<=7;j++) {
+   if(norm3(pts[i],pts[j])==0) { "DEGENERATE"; return(1); }
+   bad=forbid(bad,norm3(pts[i],pts[j]));
+ } }
+ for(i=1;i<=5;i++) { for(j=i+1;j<=6;j++) { for(k=j+1;k<=7;k++) {
+   if(area3(pts[i],pts[j],pts[k])==0) { "DEGENERATE"; return(1); }
+   bad=forbid(bad,area3(pts[i],pts[j],pts[k]));
+   for(l=k+1;l<=7;l++) {
+      if(circ4(pts[i],pts[j],pts[k],pts[l])==0) { "DEGENERATE"; return(1); }
+      bad=forbid(bad,circ4(pts[i],pts[j],pts[k],pts[l]));
+   }
+ } } }
+ for(i=6;i<=7;i++) {
+   f=pts[i][1]*pts[i][2]-36*pts[i][3]^2;
+   if(f==0) { "DEGENERATE"; return(1); }
+   bad=forbid(bad,f);
+ }
+ list gs=collision_groups(pts,bad);
+ "GROUPS "+string(size(gs));
+ if(size(gs)<=1) { "UNHANDLED"; return(0); }
+ for(i=1;i<=size(gs);i++) {
+    "WINDOW";
+    for(j=1;j<=size(gs[i]);j++) { "POLY "+string(gs[i][j]); }
+ }
+ return(1);
+}

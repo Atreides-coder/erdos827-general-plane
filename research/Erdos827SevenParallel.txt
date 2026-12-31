@@ -1,0 +1,53 @@
+7776 assignments, 1764 after filtering, 18 orbits
+orbit, dimension before/after saturation
+0 1 1
+1 1 1
+2 1 1
+3 2 -1
+4 2 1
+5 2 1
+6 2 -1
+7 1 1
+8 2 1
+9 2 -1
+10 2 -1
+11 2 1
+12 2 1
+13 2 1
+14 1 1
+15 1 1
+16 2 -1
+17: degrees 12,17 and gcd s*t-1
+All 18 rank bounds verified in characteristic zero.
+five 1194 six-orbits 5068 phase branches 12332
+1194 111654 2366
+gather
+1194
+base 9345
+quad 15145356
+tables 15145356 admissible 45960 tori 539236
+9530042 5242399 357867 13799 1173 76 0 0 0 0 0 0 0 0 0 0 0 
+input 539236
+0 319152 0 0 0 0 
+60614 0 1838 116026 5810 0 
+32198 0 20 0 1936 0 
+1588 0 0 0 16 0 
+38 0 0 0 0 0 
+flint 1 1 619 OK
+flint 1 2 59419 OK
+Singular 1 4 576 288 OK
+Singular 2 1 500 500 OK
+Singular 2 2 23376 23376 OK
+Singular 2 3 120 60 OK
+Singular 2 4 5272 2636 OK
+Singular 2 6 1690 845 OK
+Singular 2 8 1072 268 OK
+Singular 2 10 128 32 OK
+Singular 2 12 40 10 OK
+Singular 3 1 174 174 OK
+Singular 3 2 1388 1388 OK
+Singular 3 4 26 13 OK
+Singular 4 2 22 22 OK
+Singular 4 4 16 8 OK
+No admissible seven-point table.
+Two linked parallelograms: 9 surviving individual tables, 648 unit ideals.

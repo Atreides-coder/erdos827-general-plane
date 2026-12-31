@@ -1,0 +1,46 @@
+"""Selected regression checks. These do not prove a global upper bound."""
+import argparse
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parents[1] / "research"
+
+def run(name, *args):
+    result = subprocess.run([sys.executable, "-B", name+".py", *args],
+                            cwd=HERE, stdout=subprocess.PIPE, check=True)
+    return result.stdout.decode().splitlines()
+
+def check(name, signs=False, unordered=False):
+    lines = (run(name, "1") + run(name, "-1")) if signs else run(name)
+    expected = (HERE/(name+".txt")).read_text(encoding="utf-8").splitlines()
+    if unordered:
+        lines.sort()
+        expected.sort()
+    if expected != lines:
+        sys.exit(f"{name} differs from the stored transcript")
+    print("OK",name,len(lines),"lines",flush=True)
+
+if __name__ == "__main__":
+    args = argparse.ArgumentParser()
+    args.add_argument("--algebra", action="store_true", help="also run python-flint checks")
+    args.add_argument("--large", action="store_true", help="also recompute the two signed JointLast runs")
+    args.add_argument("--low-final", action="store_true", help="also check the archived final tables with C++17")
+    opt = args.parse_args()
+    for n in ["Erdos827TenPointCheck", "Erdos827JointBudget"]:
+        for row in run(n):
+            print(row)
+        print("OK",n,flush=True)
+    for n in ["Erdos827JointCycle", "Erdos827JointCycleCover"]:
+        check(n)
+    if opt.algebra or opt.large:
+        for n in ["Erdos827Junction", "Erdos827SingularCenters", "Erdos827JointCross"]:
+            check(n)
+        check("Erdos827JointCycleSS", signs=True, unordered=True)
+    if opt.low_final:
+        for row in run("Erdos827Star88", "--last"):
+            print(row)
+        print("OK Erdos827Star88 --last (final stage only)",flush=True)
+    if opt.large:
+        check("Erdos827JointLast", signs=True, unordered=True)
+

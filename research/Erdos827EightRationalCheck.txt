@@ -1,0 +1,6 @@
+five anchors: colored blocks 47 window bound 145 < 153
+six anchors: max incident window bound 489 < 495
+n=10, columns checked=304, bounds by r=[45, 81, 72, 81, 81, 81, 81, 80, 72, 81, 72]
+n=11, columns checked=352, bounds by r=[110, 100, 126, 130, 132, 162, 162, 171, 171, 171, 162, 148]
+n=12, columns checked=400, bounds by r=[44, 36, 45, 49, 44, 41, 40, 45, 44, 37, 46, 49, 48]
+OK: 36 integer rows checked, at least 50 retained P versus at most 49.

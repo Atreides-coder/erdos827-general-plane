@@ -1,0 +1,4 @@
+lower bound for 4J+q 538919620766813/735000000000 rounds up to 734
+H8: n4 >= 57, n4 <= 47
+H6: B >= 414, q >= 34, 6J+2q >= 1148
+four-triangle positive supports: 15 ordered connected incidence patterns, all on seven points with a common vertex

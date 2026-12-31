@@ -1,0 +1,4 @@
+cubic monomials, formal partials, five-face contractions: 120 20 6
+reciprocal-edge terms, reduced keys, nonzero: 10368 4076 0
+rational GP control: cubics, reciprocal rows: 1716 25740
+block rank and multiplicity, full rank: [(9, 78)] 76

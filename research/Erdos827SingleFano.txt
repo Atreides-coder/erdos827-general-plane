@@ -1,0 +1,6 @@
+one mark, missing edge (bit mask) [(52, 144), (82, 144), (97, 144)]
+zero mark and 2+ marks have disjoint common six-sets
+one mark keys 114 factors 1568 max degree 29 initial 114 surviving 1 signed factor checks 8
+one complete table, none after swapping 0,1 and 4,5
+duplicate keys 150 factors 1394 max degree 26 initial 150 surviving 18 signed factor checks 208
+all reductions lie in two explicit pairs of positions, all 16 marker checks passed

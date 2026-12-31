@@ -1,0 +1,9 @@
+one
+p 1000000009 row sizes [33, 33, 33, 33, 39] seeds 33 projection max intermediate degrees (444, 444) grid 36 moving determinants [341538514, 987758431, 810313154] PASS
+p 998244353 row sizes [33, 33, 33, 33, 39] seeds 33 projection max intermediate degrees (444, 444) grid 36 moving determinants [841799514, 80248214, 106158036] PASS
+two
+p 1000000009 row sizes [27, 27, 27, 27, 39] seeds 27 projection max intermediate degrees (372, 372) grid 49 moving determinants [21106832, 618093627, 146476848, 622682534, 662563786, 465176007] PASS
+p 998244353 row sizes [27, 27, 27, 27, 39] seeds 27 projection max intermediate degrees (372, 372) grid 49 moving determinants [735558430, 560003187, 461403845, 981140403, 949968605, 237358946] PASS
+control
+p 1000000009 row sizes [27, 27, 27, 27, 39] seeds 27 projection max intermediate degrees (372, 372) grid 49 moving determinants [860821873, 463584407, 389707631, 823775582, 593839189, 592863321] PASS
+p 998244353 row sizes [27, 27, 27, 27, 39] seeds 27 projection max intermediate degrees (372, 372) grid 49 moving determinants [286054405, 829967345, 344936314, 568806464, 398439922, 394999229] PASS
